@@ -3258,6 +3258,31 @@
       </tags>
   </entry>
   <entry>
+    <title>Hello World</title>
+    <url>/posts/4a17b156/</url>
+    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
+<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-New-post"><a href="#Create-a-New-post" class="headerlink" title="Create a New post"></a>Create a New post</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
+<h3 id="Run-Server"><a href="#Run-Server" class="headerlink" title="Run Server"></a>Run Server</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">hexo server</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
+<h3 id="Generate-Static-Files"><a href="#Generate-Static-Files" class="headerlink" title="Generate Static Files"></a>Generate Static Files</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">hexo generate</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
+<h3 id="Deploy-to-Remote-Sites"><a href="#Deploy-to-Remote-Sites" class="headerlink" title="Deploy to Remote Sites"></a>Deploy to Remote Sites</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">hexo deploy</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
+]]></content>
+      <categories>
+        <category>博客搭建</category>
+      </categories>
+      <tags>
+        <tag>Hexo</tag>
+        <tag>博客搭建</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>知识库到 Hexo 自动发布详细设计</title>
     <url>/posts/facdeb4a/</url>
     <content><![CDATA[<h2 id="知识库到-Hexo-自动发布详细设计"><a href="#知识库到-Hexo-自动发布详细设计" class="headerlink" title="知识库到 Hexo 自动发布详细设计"></a>知识库到 Hexo 自动发布详细设计</h2><blockquote>
@@ -6416,6 +6441,901 @@
       <tags>
         <tag>工具相关</tag>
         <tag>SublimeText</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Windows 常用 DOS 命令</title>
+    <url>/posts/6b7ef836/</url>
+    <content><![CDATA[<h2 id="网络命令"><a href="#网络命令" class="headerlink" title="网络命令"></a>网络命令</h2><ol>
+<li>查看以太网物理地址（MAC）</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line">ipconfig /all</span><br></pre></td></tr></table></figure>
+
+<ol start="2">
+<li>IP 地址与物理地址的对应关系</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line">arp <span class="literal">-a</span></span><br></pre></td></tr></table></figure>
+
+<ol start="3">
+<li>目标主机的连通状态</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line">ping [ <span class="type">IP</span> ]</span><br></pre></td></tr></table></figure>
+
+<ol start="4">
+<li>跟踪路径（跟踪本机到目标主机经过的路由）</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line">tracert [ <span class="type">IP</span> ]</span><br></pre></td></tr></table></figure>
+
+<h2 id="控制台命令"><a href="#控制台命令" class="headerlink" title="控制台命令"></a>控制台命令</h2><ol start="5">
+<li>清屏</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cls</span></span><br></pre></td></tr></table></figure>
+
+<h2 id="目录操作"><a href="#目录操作" class="headerlink" title="目录操作"></a>目录操作</h2><ol start="6">
+<li>切换盘符</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line">E:</span><br></pre></td></tr></table></figure>
+
+<ol start="7">
+<li>进入对应目录</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> [ <span class="type">file</span> <span class="type">path</span> ]</span><br></pre></td></tr></table></figure>
+
+<ol start="8">
+<li>显示文件目录内容</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">dir</span></span><br></pre></td></tr></table></figure>
+
+<ol start="9">
+<li>目录返回</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> ..   <span class="comment"># 返回上级目录</span></span><br><span class="line"><span class="built_in">cd</span> \    <span class="comment"># 返回当前盘符根目录</span></span><br></pre></td></tr></table></figure>
+
+<ol start="10">
+<li>新建目录</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">md</span> [ <span class="type">file</span> <span class="type">name</span> ]</span><br></pre></td></tr></table></figure>
+
+<ol start="11">
+<li>删除目录（不可以有内容）</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">rd</span> [ <span class="type">file</span> <span class="type">name</span> ]</span><br></pre></td></tr></table></figure>
+
+<h2 id="文件操作"><a href="#文件操作" class="headerlink" title="文件操作"></a>文件操作</h2><ol start="12">
+<li>修改文件大小（将其他文件的大小合并到需要扩充的文件）</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">copy img.jpg /b + music.mp3 10Mimg.jpg</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">copy 原图名称 /b + 需要扩充的文件名称 新图名称</span></span><br></pre></td></tr></table></figure>
+
+<ol start="13">
+<li>复制文件</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">copy</span> [ <span class="type">file</span> <span class="type">name</span> ]</span><br></pre></td></tr></table></figure>
+
+<ol start="14">
+<li>剪切文件</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">move</span> [ <span class="type">file</span> <span class="type">name</span> ]</span><br></pre></td></tr></table></figure>
+
+<ol start="15">
+<li>删除文件</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">del</span> [ <span class="type">file</span> <span class="type">name</span> ]</span><br></pre></td></tr></table></figure>
+
+<ol start="16">
+<li>删除文件夹内所有文件（不包含文件夹）</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">del</span> *.* </span><br></pre></td></tr></table></figure>
+
+<ol start="17">
+<li>格式化数据盘（危险操作，会清空指定盘数据）</li>
+</ol>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line">format E:</span><br></pre></td></tr></table></figure>
+]]></content>
+      <categories>
+        <category>操作系统</category>
+      </categories>
+      <tags>
+        <tag>Windows</tag>
+        <tag>Dos</tag>
+        <tag>操作系统</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Windows 常见问题</title>
+    <url>/posts/e3ba8429/</url>
+    <content><![CDATA[<h2 id="重装系统后，风扇转速不正常"><a href="#重装系统后，风扇转速不正常" class="headerlink" title="重装系统后，风扇转速不正常"></a>重装系统后，风扇转速不正常</h2><blockquote>
+<p>异常状态：开机、打开应用、打开网页，风扇狂转</p>
+</blockquote>
+<p>解决： BIOS t 调整风扇转速（PWM 模式）</p>
+<p>风冷 &amp; CPU &amp; 机箱：</p>
+<ul>
+<li>[ 60 度, 40% ]</li>
+<li>[ 70 度, 60% ]</li>
+<li>[ 75 度, 80% ]</li>
+<li>[ 80 度, 100% ]<br>水冷：</li>
+<li>[ 60 度, 70% ]</li>
+<li>[ 80 度, 100% ]</li>
+</ul>
+<h2 id="Windows-清理"><a href="#Windows-清理" class="headerlink" title="Windows 清理"></a>Windows 清理</h2><h3 id="清理-WinSxS-文件夹"><a href="#清理-WinSxS-文件夹" class="headerlink" title="清理 WinSxS 文件夹"></a>清理 WinSxS 文件夹</h3><p>在 powershell 窗口中输入命令：</p>
+<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line">dism.exe /online /Cleanup<span class="literal">-Image</span> /StartComponentCleanup</span><br></pre></td></tr></table></figure>
+
+<h2 id="让英文文件夹显示的是中文名称"><a href="#让英文文件夹显示的是中文名称" class="headerlink" title="让英文文件夹显示的是中文名称"></a>让英文文件夹显示的是中文名称</h2><p>desktop.ini 文件配置：</p>
+<p><code>[.ShellClassInfo]</code></p>
+<p>LocalizedResourceName&#x3D;公共</p>
+<p>在上层文件夹中用 cmd 执行 “attrib +s 文件夹名称 “</p>
+<figure class="highlight cmd"><table><tr><td class="code"><pre><span class="line"><span class="built_in">attrib</span> +s 文件夹名称</span><br></pre></td></tr></table></figure>
+
+<h2 id="删除启动项"><a href="#删除启动项" class="headerlink" title="删除启动项"></a>删除启动项</h2><figure class="highlight cmd"><table><tr><td class="code"><pre><span class="line"># 命令 BCDEDIT</span><br><span class="line">Windows 启动管理器</span><br><span class="line">--------------------</span><br><span class="line">标识符                  &#123;bootmgr&#125;</span><br><span class="line">device                  partition=\Device\HarddiskVolume9</span><br><span class="line"><span class="built_in">path</span>                    \EFI\Microsoft\Boot\bootmgfw.efi</span><br><span class="line">description             Windows Boot Manager</span><br><span class="line">locale                  zh-CN</span><br><span class="line">inherit                 &#123;globalsettings&#125;</span><br><span class="line">default                 &#123;current&#125;</span><br><span class="line">resumeobject            &#123;<span class="number">907</span>d43ff-<span class="number">8158</span>-<span class="number">11</span>ef-<span class="number">88</span>fc-bf160908ff95&#125;</span><br><span class="line">displayorder            &#123;current&#125;</span><br><span class="line">                        &#123;<span class="number">88888866</span>-<span class="number">7880</span>-<span class="number">46</span>de-<span class="number">8439</span>-<span class="number">4</span>fc3d0fb4ce6&#125;</span><br><span class="line">toolsdisplayorder       &#123;memdiag&#125;</span><br><span class="line">timeout                 <span class="number">30</span></span><br><span class="line"></span><br><span class="line">Windows 启动加载器</span><br><span class="line">-------------------</span><br><span class="line">标识符                  &#123;current&#125;</span><br><span class="line">device                  partition=C:</span><br><span class="line"><span class="built_in">path</span>                    \Windows\system32\winload.efi</span><br><span class="line">description             Windows <span class="number">10</span></span><br><span class="line">locale                  zh-CN</span><br><span class="line">inherit                 &#123;bootloadersettings&#125;</span><br><span class="line">recoverysequence        &#123;<span class="number">5</span>b7a3d51-<span class="number">03</span>d5-<span class="number">11</span>ef-<span class="number">95</span>bc-d36910f8673c&#125;</span><br><span class="line">displaymessageoverride  Recovery</span><br><span class="line">recoveryenabled         Yes</span><br><span class="line">isolatedcontext         Yes</span><br><span class="line">allowedinmemorysettings <span class="number">0</span>x15000075</span><br><span class="line">osdevice                partition=C:</span><br><span class="line">systemroot              \Windows</span><br><span class="line">resumeobject            &#123;<span class="number">5</span>b7a3d4f-<span class="number">03</span>d5-<span class="number">11</span>ef-<span class="number">95</span>bc-d36910f8673c&#125;</span><br><span class="line">nx                      OptIn</span><br><span class="line">bootmenupolicy          Standard</span><br><span class="line"></span><br><span class="line">Windows 启动加载器</span><br><span class="line">-------------------</span><br><span class="line">标识符                  &#123;<span class="number">88888866</span>-<span class="number">7880</span>-<span class="number">46</span>de-<span class="number">8439</span>-<span class="number">4</span>fc3d0fb4ce6&#125;</span><br><span class="line">device                  ramdisk=[C:]\WEPE\WEPE64.WIM,&#123;<span class="number">888885</span>bd-e62a-<span class="number">4</span>d9f-b133-f2551f11e866&#125;</span><br><span class="line"><span class="built_in">path</span>                    \windows\system32\boot\winload.efi</span><br><span class="line">description             微 PE 工具箱</span><br><span class="line">osdevice                ramdisk=[C:]\WEPE\WEPE64.WIM,&#123;<span class="number">888885</span>bd-e62a-<span class="number">4</span>d9f-b133-f2551f11e866&#125;</span><br><span class="line">systemroot              \windows</span><br><span class="line">nx                      OptIn</span><br><span class="line">pae                     ForceEnable</span><br><span class="line">detecthal               Yes</span><br><span class="line">winpe                   Yes</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<p>删除启动项</p>
+<figure class="highlight cmd"><table><tr><td class="code"><pre><span class="line">bcdedit /delete &#123;<span class="number">907</span>d4400-<span class="number">8158</span>-<span class="number">11</span>ef-<span class="number">88</span>fc-bf160908ff95&#125;</span><br></pre></td></tr></table></figure>
+
+<h2 id="Windows-定时任务（怎么开机就执行-Bat-文件）"><a href="#Windows-定时任务（怎么开机就执行-Bat-文件）" class="headerlink" title="Windows 定时任务（怎么开机就执行 Bat 文件）"></a>Windows 定时任务（怎么开机就执行 Bat 文件）</h2><h3 id="方法一：将脚本放入「启动」文件夹"><a href="#方法一：将脚本放入「启动」文件夹" class="headerlink" title="方法一：将脚本放入「启动」文件夹"></a><strong>方法一：将脚本放入「启动」文件夹</strong></h3><p><strong>特点</strong>：简单快捷，但需用户登录后执行。</p>
+<p>​<strong>​步骤​</strong>​：</p>
+<ol>
+<li><strong>打开启动文件夹</strong>：<ul>
+<li>按 <code>Win + R</code>，输入 <code>shell:startup</code> 回车</li>
+</ul>
+</li>
+<li><strong>创建脚本快捷方式</strong>：<ul>
+<li>将你的 <code>.bat</code> 文件<strong>复制</strong>到该文件夹，或右键选择「新建快捷方式」。</li>
+<li>若需管理员权限，右键快捷方式 → <strong>属性</strong> → <strong>高级</strong> → 勾选 <strong>用管理员身份运行</strong>。</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3 id="方法二：通过任务计划程序（目前使用）"><a href="#方法二：通过任务计划程序（目前使用）" class="headerlink" title="方法二：通过任务计划程序（目前使用）"></a><strong>方法二：通过任务计划程序</strong>（目前使用）</h3><p><strong>特点</strong>：可设置开机自动执行（无需登录）、管理员权限、后台静默运行。</p>
+<p>​<strong>​步骤​</strong>​：</p>
+<ol>
+<li><strong>打开任务计划程序</strong>：<ul>
+<li>按 <code>Win + R</code>，输入 <code>taskschd.msc</code> 回车。</li>
+</ul>
+</li>
+<li><strong>创建新任务</strong>：<ul>
+<li>右侧点击 <strong>创建任务</strong> → 输入名称（如 <code>AutoRun BAT</code>）。</li>
+</ul>
+</li>
+<li><strong>设置触发器</strong>：<ul>
+<li><strong>新建</strong> → 选择 <strong>登录时</strong> 或 <strong>启动时</strong>（启动时需管理员权限）。</li>
+</ul>
+</li>
+<li><strong>设置操作</strong>：<ul>
+<li><strong>新建</strong> → 操作选择 <strong>启动程序</strong> → 浏览选择你的 <code>.bat</code> 文件。</li>
+<li>若需隐藏窗口：添加参数 <code>cmd /c &quot;你的脚本.bat&quot;</code>，并在 <strong>起始于</strong> 填写脚本所在目录。</li>
+</ul>
+</li>
+<li><strong>配置权限</strong>：<ul>
+<li><strong>常规</strong> → 勾选 <strong>不管用户是否登录都要运行</strong> 和 <strong>使用最高权限</strong>。</li>
+</ul>
+</li>
+<li><strong>保存任务</strong> → 重启测试。</li>
+</ol>
+<hr>
+<h3 id="方法三：修改注册表"><a href="#方法三：修改注册表" class="headerlink" title="方法三：修改注册表"></a><strong>方法三：修改注册表</strong></h3><p><strong>特点</strong>：直接写入系统启动项，但需谨慎操作。</p>
+<p>​<strong>​步骤​</strong>​：</p>
+<ol>
+<li><p>按 <code>Win + R</code>，输入 <code>regedit</code> 回车。</p>
+</li>
+<li><p>导航到注册表路径：HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Run</p>
+</li>
+<li><p><strong>新建字符串值</strong>：</p>
+<ul>
+<li>右键空白处 → <strong>新建</strong> → <strong>字符串值</strong> → 名称自定义（如 <code>AutoRunBAT</code>）。</li>
+<li>双击该值，在 <strong>数值数据</strong> 中填写脚本绝对路径（如 <code>&quot;C:\Scripts\your_script.bat&quot;</code>）。</li>
+</ul>
+</li>
+<li><p>重启生效。</p>
+</li>
+</ol>
+<hr>
+<h3 id="方法四：组策略编辑器（专业版-企业版）"><a href="#方法四：组策略编辑器（专业版-企业版）" class="headerlink" title="方法四：组策略编辑器（专业版&#x2F;企业版）"></a><strong>方法四：组策略编辑器（专业版&#x2F;企业版）</strong></h3><p><strong>特点</strong>：适合企业环境集中管理。</p>
+<p>​<strong>​步骤​</strong>​：</p>
+<ol>
+<li>按 <code>Win + R</code>，输入 <code>gpedit.msc</code> 回车。</li>
+<li>导航到路径：计算机配置 → Windows 设置 → 脚本（启动&#x2F;关机）</li>
+<li><strong>双击「启动」</strong> → <strong>添加</strong> → 浏览选择你的 <code>.bat</code> 文件。</li>
+<li>重启生效。</li>
+</ol>
+<h2 id="Microsoft-Visual-C-Redistributable"><a href="#Microsoft-Visual-C-Redistributable" class="headerlink" title="Microsoft Visual C++ Redistributable"></a>Microsoft Visual C++ Redistributable</h2><p>Microsoft Visual C++ 2008 Redistributable:</p>
+<p><a href="https://www.microsoft.com/zh-cn/download/details.aspx?id=26368">https://www.microsoft.com/zh-cn/download/details.aspx?id=26368</a></p>
+<p>Microsoft Visual C++ 2010 Redistributable:</p>
+<p><a href="https://www.microsoft.com/zh-cn/download/details.aspx?id=26999">https://www.microsoft.com/zh-cn/download/details.aspx?id=26999</a></p>
+<p>Microsoft Visual C++ 2012 Redistributable:</p>
+<p><a href="https://www.microsoft.com/zh-cn/download/details.aspx?id=30679">https://www.microsoft.com/zh-cn/download/details.aspx?id=30679</a></p>
+<p>Microsoft Visual C++ 2013 Redistributable:</p>
+<p><a href="https://www.microsoft.com/zh-cn/download/details.aspx?id=40784">https://www.microsoft.com/zh-cn/download/details.aspx?id=40784</a></p>
+<p>Microsoft Visual C++ 2015&#x2F;2017&#x2F;2019 Redistributable:</p>
+<p><a href="https://support.microsoft.com/zh-cn/help/2977003/the-latest-supported-visual-c-downloads">https://support.microsoft.com/zh-cn/help/2977003/the-latest-supported-visual-c-downloads</a></p>
+<p>在 64 位平台上，请下载并安装 vcredist_x64.exe。</p>
+<p>在 32 位平台上，请下载并安装 vcredist_x86.exe。</p>
+]]></content>
+      <categories>
+        <category>操作系统</category>
+      </categories>
+      <tags>
+        <tag>Windows</tag>
+        <tag>操作系统</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Linux 常用命令</title>
+    <url>/posts/817c7d82/</url>
+    <content><![CDATA[<p><strong>[ 命令格式 ]</strong></p>
+<ul>
+<li>命令 [ 选项 ][ 参数 ]</li>
+<li>例： ls -la &#x2F;home</li>
+</ul>
+<h2 id="目录处理命令"><a href="#目录处理命令" class="headerlink" title="目录处理命令"></a>目录处理命令</h2><ul>
+<li>ls<ul>
+<li>原意： list</li>
+<li>功能： 显示目录文件</li>
+<li>选项： -a： 显示所有文件 (all)，-l： 显示详细信息 (long)</li>
+<li>参数： 路径（非必填）</li>
+<li>语法： ls -la &#x2F;home</li>
+</ul>
+</li>
+<li>cd<ul>
+<li>原意： change directory</li>
+<li>功能： 切换目录</li>
+<li>参数： 路径</li>
+<li>语法： cd &#x2F;home (绝对路径) 或者 cd admin (相对路径)</li>
+</ul>
+</li>
+<li>pwd<ul>
+<li>原意： print working directory</li>
+<li>功能： 显示当前目录</li>
+<li>语法： pwd</li>
+</ul>
+</li>
+<li>mkdir<ul>
+<li>原意： make directories</li>
+<li>功能： 创建空目录</li>
+<li>选项： -p： 递归创建 (可以创建不存在的目录，如： &#x2F;home&#x2F;admin&#x2F;document&#x2F;work)</li>
+<li>参数： 目录名</li>
+<li>语法： mkdir -p [目录名]</li>
+</ul>
+</li>
+<li>cp<ul>
+<li>原意： copy</li>
+<li>功能： 复制文件或目录</li>
+<li>选项： -r： 复制目录，-p： 保留文件属性 copy(保留创建时间等)</li>
+<li>参数： [原文件或目录][目标目录]</li>
+<li>语法： cp -rp [原文件或目录][目标目录]</li>
+</ul>
+</li>
+<li>mv<ul>
+<li>原意： move</li>
+<li>功能： 剪切文件或者改文件名</li>
+<li>参数： [原文件或目录][目标目录] 或者 [原文件名][修改文件名]</li>
+<li>语法： mv [原文件或目录][目标目录]</li>
+</ul>
+</li>
+<li>rm<ul>
+<li>原意： remove</li>
+<li>功能： 删除文件或目录</li>
+<li>选项： -r： 删除目录，-f： 强制删除</li>
+<li>参数： 文件或目录</li>
+<li>语法： rm -rf [文件或目录] &#x3D;&#x3D;&gt; 强制删除</li>
+</ul>
+</li>
+<li>rmdir<ul>
+<li>原意： remove empty directories</li>
+<li>功能： 删除空目录</li>
+<li>语法： rmdir [空目录]</li>
+</ul>
+</li>
+</ul>
+<h2 id="文件处理命令"><a href="#文件处理命令" class="headerlink" title="文件处理命令"></a>文件处理命令</h2><ul>
+<li>touch<ul>
+<li>功能： 创建空文件</li>
+<li>语法： touch [文件名]</li>
+</ul>
+</li>
+<li>cat<ul>
+<li>功能： 显示文件内容</li>
+<li>选项： -n 显示行号</li>
+<li>语法： cat [文件名]</li>
+</ul>
+</li>
+<li>tac<ul>
+<li>功能： 反向显示文件内容</li>
+<li>选项： -n 显示行号</li>
+<li>语法： tac [文件名]</li>
+</ul>
+</li>
+<li>more<ul>
+<li>功能： 分页显示文件内容</li>
+<li>语法： more [文件名]</li>
+<li>操作： 空格 &#x3D;&gt; 换页; Enter &#x3D;&gt; 换行; Q &#x3D;&gt; 退出; （B &#x3D;&gt; 上翻）</li>
+</ul>
+</li>
+<li>ln<ul>
+<li>原意： link</li>
+<li>功能： 创建软链接 (快捷方式) 或硬链接 (复制文件，文件内容动态变化)</li>
+<li>选项： -s： 创建软链接</li>
+<li>语法： ln -s [原文件或目录][目标文件或目录] &#x3D;&#x3D;&gt; 软链接; ln [原文件或目录][目标文件或目录] &#x3D;&#x3D;&gt; 硬链接;</li>
+</ul>
+</li>
+<li>less<ul>
+<li>功能： 分页显示文件内容</li>
+<li>语法： less [文件名]</li>
+<li>操作： 空格 &#x3D;&gt; 换页; Enter &#x3D;&gt; 换行; Q &#x3D;&gt; 退出; B &#x3D;&gt; 向上翻页</li>
+</ul>
+</li>
+<li>head<ul>
+<li>功能： 显示文件前面几行</li>
+<li>选项： -n： 指定行数</li>
+<li>语法： head -n 10 [文件名]</li>
+</ul>
+</li>
+<li>tail<ul>
+<li>功能： 显示文件后面几行</li>
+<li>选项： -n： 指定行数; -f： 动态显示文件末尾的内容</li>
+<li>语法： tail -n 10 [文件名]</li>
+</ul>
+</li>
+</ul>
+<h2 id="文件搜索命令"><a href="#文件搜索命令" class="headerlink" title="文件搜索命令"></a>文件搜索命令</h2><ul>
+<li><p>find</p>
+<ul>
+<li><p>功能： 文件搜索</p>
+</li>
+<li><p>语法： find [搜素范围][匹配条件] [搜素内容]</p>
+</li>
+<li><p>例： find &#x2F;home -name log.md (搜素 log.md 文件)</p>
+<blockquote>
+<p>[ 匹配条件 ]</p>
+<ul>
+<li><p>name： 名称搜素</p>
+</li>
+<li><p>size： 文件大小搜素 (按块搜素，1 块 &#x3D; 0.5k，00M &#x3D; 204800 块)</p>
+</li>
+<li><p>+n(+204800) 大于 204800</p>
+</li>
+<li><p>-n</p>
+</li>
+<li><p>n 等于</p>
+</li>
+<li><p>type： 文件类型</p>
+</li>
+</ul>
+</blockquote>
+</li>
+</ul>
+</li>
+<li><p>grep</p>
+<ul>
+<li>功能： 在文件中搜索字符串匹配的行并输出</li>
+<li>选项： -i 不区分大小写; -v 排除指定字符串</li>
+<li>语法： grep -iv [指定字符串][文件]</li>
+</ul>
+</li>
+<li><p>locate</p>
+<ul>
+<li>功能： 在文件资料库中查找文件</li>
+<li>语法： locate [文件名]</li>
+</ul>
+</li>
+<li><p>which</p>
+<ul>
+<li>功能： 搜索命令所在目录及别名信息</li>
+<li>语法： which [命令]</li>
+</ul>
+</li>
+<li><p>whereis</p>
+<ul>
+<li>功能： 搜索命令所在目录以及帮助文档路径</li>
+<li>语法： whereis [命令]</li>
+</ul>
+</li>
+</ul>
+<h2 id="帮助命令"><a href="#帮助命令" class="headerlink" title="帮助命令"></a>帮助命令</h2><ul>
+<li>man<ul>
+<li>功能： 获取帮助信息</li>
+<li>语法： man [命令或帮助文件]</li>
+</ul>
+</li>
+<li>help<ul>
+<li>功能： 获取 shell 内置命令的帮助信息</li>
+<li>语法： help [内置命令]</li>
+</ul>
+</li>
+</ul>
+<h2 id="权限管理命令"><a href="#权限管理命令" class="headerlink" title="权限管理命令"></a>权限管理命令</h2><ul>
+<li>chmod<ul>
+<li>原意： change mode</li>
+<li>功能： 改变文件或目录的权限</li>
+<li>语法： chmod [ugoa+-&#x3D;rwx][文件或目录]</li>
+<li>例： chmod u-r [文件或目录] &#x3D;&gt; 对文件的所属者去掉 r 权限</li>
+<li>语法： chmod [mode &#x3D; 777][文件或目录] &#x3D;&gt; 给文件设置所有的用户拥有全部的权限</li>
+<li>例： chmod 764 [文件或目录]</li>
+<li>执行权限： 所有用户</li>
+</ul>
+</li>
+</ul>
+<blockquote>
+<p><strong>[ u，g，o，a 分别代表用户 ]</strong></p>
+<ul>
+<li>u： User 所属者</li>
+<li>g： Group 用户组</li>
+<li>o： Other 其他用户</li>
+<li>a： all 所有人</li>
+</ul>
+<p><strong>[ r，w，x 分别代表权限 ]</strong></p>
+<ul>
+<li>r： read 读权限<ul>
+<li>用数字表示 4</li>
+</ul>
+</li>
+<li>w： write 写权限<ul>
+<li>用数字表示 2</li>
+</ul>
+</li>
+<li>x： 执行权限<ul>
+<li>用数字表示 1</li>
+</ul>
+</li>
+<li>每一个文件或目录都会用 rwxrwxrwx 来显示 ugo 三者的权限 (顺序不可变)</li>
+<li>例： rwxrw-r– 指的是 u 拥有所有的权限，g 拥有读写的权限，o 只拥有&gt;读的权限<ul>
+<li>用数字表示： 764（4+2+1，4+2，4）</li>
+</ul>
+</li>
+</ul>
+</blockquote>
+<ul>
+<li>chown<ul>
+<li>原意： change file ownership</li>
+<li>功能： 改变文件或目录的所属者</li>
+<li>语法： chown [用户][文件&#x2F;目录]</li>
+<li>执行权限： root</li>
+</ul>
+</li>
+<li>umask<ul>
+<li>命令英文原意： the user file-creation mask</li>
+<li>显示、设置文件的缺省权限 (默认权限)</li>
+<li>执行权限： 所有用户</li>
+<li>语法： umask [-S] -S 以 rwx 形式显示新建文件的缺省权限</li>
+</ul>
+</li>
+</ul>
+<h2 id="用户管理命令"><a href="#用户管理命令" class="headerlink" title="用户管理命令"></a>用户管理命令</h2><ul>
+<li>useradd<ul>
+<li>功能： 添加新用户</li>
+<li>执行权限： root</li>
+</ul>
+</li>
+<li>passwd<ul>
+<li>功能： 修改密码</li>
+</ul>
+</li>
+<li>who<ul>
+<li>功能： 查看登录用户信息</li>
+</ul>
+</li>
+<li>w<ul>
+<li>功能： 当前用户详细信息</li>
+</ul>
+</li>
+</ul>
+<h2 id="压缩解压命令"><a href="#压缩解压命令" class="headerlink" title="压缩解压命令"></a>压缩解压命令</h2><ul>
+<li>tar<ul>
+<li>功能： 打包文件或目录</li>
+<li>说明： <strong>结合 gzip 命令</strong></li>
+<li>语法： tar -zcf 新的文件名.tar.gz [目标文件或目录] &#x3D;&#x3D;&gt;直接打包压缩</li>
+<li>解压： tar -zxf 文件名.tar.gz</li>
+</ul>
+</li>
+<li>zip<ul>
+<li>功能： 压缩文件或目录</li>
+<li>选项： -r 压缩目录</li>
+<li>语法： zip [新的文件名][目标文件或目录]</li>
+<li>解压： unzip [压缩文件名.zip]</li>
+</ul>
+</li>
+<li>bzip2<ul>
+<li>功能： 打包文件 ()</li>
+<li>选项： -k 保留原文件</li>
+<li>说明： <strong>结合 tar 命令使用</strong></li>
+<li>语法： tar -cjf 新的文件名.tar.bz2 [目标文件或目录] &#x3D;&#x3D;&gt;直接打包压缩</li>
+<li>解压： tar -xjf 文件名.tar.bz2</li>
+</ul>
+</li>
+</ul>
+<h2 id="网络命令"><a href="#网络命令" class="headerlink" title="网络命令"></a>网络命令</h2><ul>
+<li>ping<ul>
+<li>功能： 测试网络连通性</li>
+<li>语法： ping [ip 地址]</li>
+</ul>
+</li>
+<li>last<ul>
+<li>功能： 列出目前和过去登入系统的用户信息</li>
+<li>语法： last</li>
+</ul>
+</li>
+<li>traceroute<ul>
+<li>功能： 显示数据包到主机间的路径</li>
+<li>语法： traceroute [ip 地址 或 域名]</li>
+</ul>
+</li>
+<li>netstat<ul>
+<li>功能： 显示网络相关信息</li>
+<li>语法： netstat</li>
+</ul>
+</li>
+<li>steup<ul>
+<li>功能： 配置网络</li>
+<li>语法： steup</li>
+</ul>
+</li>
+<li>write<ul>
+<li>功能： 给用户发信息</li>
+<li>语法： write [用户名]</li>
+</ul>
+</li>
+<li>wall<ul>
+<li>功能： 发广播信息</li>
+<li>语法： wall</li>
+</ul>
+</li>
+<li>mail<ul>
+<li>功能： 发送电子邮件</li>
+<li>语法： mail [用户名]</li>
+</ul>
+</li>
+</ul>
+<h2 id="关机重启命令"><a href="#关机重启命令" class="headerlink" title="关机重启命令"></a>关机重启命令</h2><ul>
+<li>shutdown [选项] now(时间)<ul>
+<li>-c 取消</li>
+<li>-h 关机</li>
+<li>-r 重启</li>
+</ul>
+</li>
+<li>其他关机<ul>
+<li>halt</li>
+<li>poweroff</li>
+<li>init 0</li>
+</ul>
+</li>
+<li>其他重启<ul>
+<li>reboot</li>
+<li>init 6</li>
+</ul>
+</li>
+<li>扩展</li>
+<li>0 –&gt; 关机</li>
+<li>1 –&gt; 单用户</li>
+<li>2 –&gt; 不完全多用户，不含 nfs 服务</li>
+<li>3 –&gt; 完全多用户</li>
+<li>4 –&gt; 未分配</li>
+<li>5 –&gt; 图形界面</li>
+<li>6 –&gt; 重启</li>
+</ul>
+]]></content>
+      <categories>
+        <category>操作系统</category>
+      </categories>
+      <tags>
+        <tag>操作系统</tag>
+        <tag>Linux</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>linux 软件安装</title>
+    <url>/posts/43da68e1/</url>
+    <content><![CDATA[<h2 id="Linux-环境搭建"><a href="#Linux-环境搭建" class="headerlink" title="Linux 环境搭建"></a>Linux 环境搭建</h2><h3 id="Linux-安装-Java"><a href="#Linux-安装-Java" class="headerlink" title="Linux 安装 Java"></a>Linux 安装 Java</h3><ul>
+<li>查看系统是否安装过 Java</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">yum search java | grep jdk</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>如果有旧版本的 Java，可以用如下方法卸载 Java</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">yum ‐y remove java‐1.8.0‐openjdk*</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>查看 Java 软件包列表</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">yum ‐y list java*</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>下载安装 java1.8 的所有软件包，中途需要输入 y 来确认下载</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">yum install java‐1.8.0‐openjdk*</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>安装成功，输入如下命令检查是否安装成功，如果返回正确的版本号则表示安装成功。</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">java ‐version</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>Java 安装目录</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">/usr/lib/jvm/java‐1.8.0‐openjdk</span><br></pre></td></tr></table></figure>
+
+<h3 id="Linux-安装-MySQL"><a href="#Linux-安装-MySQL" class="headerlink" title="Linux 安装 MySQL"></a>Linux 安装 MySQL</h3><ul>
+<li>使用 wget 获取 rpm 包</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">wget http://repo.mysql.com//mysql57‐community‐release‐el7‐8.noarch.rpm</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>安装 mysql community‐release</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">- yum ‐y install mysql57‐community‐release‐el7‐8.noarch.rpm</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>安装 mysql 服务器</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">yum ‐y install mysql‐community‐server.x86_64</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>启动 MySQL 服务器</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">systemctl start mysqld.service</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>检查 MySQL 服务器的状态</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">systemctl status mysqld.service</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>查看初始化密码</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">grep &#x27;temporary password&#x27; /var/log/mysqld.log</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>使用初始化密码进入数据库</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">mysql ‐uroot ‐p</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>修改密码</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">ALTER USER &#x27;root&#x27;@&#x27;localhost&#x27; IDENTIFIED BY &#x27;简单密码&#x27;;</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>修改密码强度</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">set global validate_password_length=4;</span><br><span class="line"></span><br><span class="line">set global validate_password_policy=0;</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>创建一个可以远程的账号</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">CREATE USER &#x27;root&#x27;@&#x27;%&#x27; IDENTIFIED BY &#x27;root&#x27;;</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>给远程的账号赋予权限</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">GRANT ALL ON _._ TO &#x27;root&#x27;@&#x27;%&#x27;;</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>如果还连不上，请关闭防火墙</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">查看防火墙状态： systemctl status firewalld.service</span><br><span class="line"></span><br><span class="line">执行关闭命令： systemctl stop firewalld.service</span><br><span class="line"></span><br><span class="line">再次执行查看防火墙命令：systemctl status firewalld.service</span><br><span class="line"></span><br><span class="line">执行开机禁用防火墙自启命令  ： systemctl disable firewalld.service</span><br><span class="line"></span><br><span class="line">启动：systemctl start firewalld.service</span><br><span class="line"></span><br><span class="line">防火墙随系统开启启动  ： systemctl enable firewalld.service</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>MySQL 8.0 连不上</li>
+</ul>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">ALTER USER &#x27;root&#x27;@&#x27;%&#x27; IDENTIFIED WITH mysql_native_password BY &#x27;root&#x27;;</span><br></pre></td></tr></table></figure>
+
+<ul>
+<li>详细参考: <a href="https://www.cnblogs.com/zhanyd/p/10001138.html">https://www.cnblogs.com/zhanyd/p/10001138.html</a></li>
+</ul>
+<h3 id="Linux-安装-Redis"><a href="#Linux-安装-Redis" class="headerlink" title="Linux 安装 Redis"></a>Linux 安装 Redis</h3><ul>
+<li>详细参考: <a href="https://www.cnblogs.com/zuidongfeng/p/8032505.html">https://www.cnblogs.com/zuidongfeng/p/8032505.html</a></li>
+<li>启动 redis: (启动目录：&#x2F;root&#x2F;redis-4.0.6&#x2F;src)<ul>
+<li>.&#x2F;redis-server &#x2F;root&#x2F;redis-4.0.6&#x2F;redis.conf()</li>
+</ul>
+</li>
+<li>查看进程： ps -ef | grep redis</li>
+</ul>
+<h3 id="Linux-启动-Jar-包"><a href="#Linux-启动-Jar-包" class="headerlink" title="Linux 启动 Jar 包"></a>Linux 启动 Jar 包</h3><ul>
+<li>创建目录：&#x2F;home&#x2F;webapps&#x2F;testsell (目录可以随便)</li>
+<li>下载 rz<ul>
+<li>yum install lrzsz</li>
+<li>rz 上传文件</li>
+<li>sz 下载文件</li>
+</ul>
+</li>
+<li>启动 jar 包<ul>
+<li>Java -jar sell.jar</li>
+<li>后台启动：nohup Java -jar sell.jar</li>
+<li>指定端口号启动:nohup Java -jar sell.jar –server.port&#x3D;8080</li>
+</ul>
+</li>
+</ul>
+]]></content>
+      <categories>
+        <category>操作系统</category>
+      </categories>
+      <tags>
+        <tag>操作系统</tag>
+        <tag>Linux</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>linux 配置总结</title>
+    <url>/posts/75790305/</url>
+    <content><![CDATA[<h2 id="Linux-配置静态-IP"><a href="#Linux-配置静态-IP" class="headerlink" title="Linux 配置静态 IP"></a>Linux 配置静态 IP</h2><ol>
+<li>安装 ifconfig</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">yum search ifconfig  =&gt; ifconfig 在 net-tools.x86_64 包中</span><br><span class="line"></span><br><span class="line">sudo yum install net-tools.x86_64</span><br></pre></td></tr></table></figure>
+
+<ol start="2">
+<li>查看 IP 信息</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line">ifconfig / ip addr  # 查看IP 和子网掩码</span><br><span class="line">       enp0s3: flags=4163&lt;UP,BROADCAST,RUNNING,MULTICAST&gt;  mtu 1500</span><br><span class="line">           inet 192.168.1.222  netmask 255.255.255.0  broadcast 192.168.1.255</span><br><span class="line">           inet6 fe80::c597:178c:e00f:9029  prefixlen 64  scopeid 0x20&lt;link&gt;</span><br><span class="line">           ether 08:00:27:50:18:58  txqueuelen 1000  (Ethernet)</span><br><span class="line">           RX packets 4306  bytes 313127 (305.7 KiB)</span><br><span class="line">           RX errors 0  dropped 0  overruns 0  frame 0</span><br><span class="line">           TX packets 1243  bytes 225826 (220.5 KiB)</span><br><span class="line">           TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0</span><br><span class="line">route -n # 查看网关 GATEWAY</span><br><span class="line">	[root@localhost etc]# route -n</span><br><span class="line">       Kernel IP routing table</span><br><span class="line">       Destination     Gateway         Genmask         Flags Metric Ref    Use Iface</span><br><span class="line">       0.0.0.0         192.168.1.1     0.0.0.0         UG    100    0        0 enp0s3</span><br><span class="line">       172.17.0.0      0.0.0.0         255.255.0.0     U     0      0        0 docker0</span><br><span class="line">       192.168.1.0     0.0.0.0         255.255.255.0   U     100    0        0 enp0s3</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<ol start="3">
+<li>修改配置文件</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">vi /etc/sysconfig/network-scripts/ifcfg-enp0s3</span><br><span class="line"></span><br><span class="line">TYPE=&quot;Ethernet&quot;</span><br><span class="line">   PROXY_METHOD=&quot;none&quot;</span><br><span class="line">   BROWSER_ONLY=&quot;no&quot;</span><br><span class="line">   DEFROUTE=&quot;yes&quot;</span><br><span class="line">   IPV4_FAILURE_FATAL=&quot;no&quot;</span><br><span class="line">   IPV6INIT=&quot;yes&quot;</span><br><span class="line">   IPV6_AUTOCONF=&quot;yes&quot;</span><br><span class="line">   IPV6_DEFROUTE=&quot;yes&quot;</span><br><span class="line">   IPV6_FAILURE_FATAL=&quot;no&quot;</span><br><span class="line">   IPV6_ADDR_GEN_MODE=&quot;stable-privacy&quot;</span><br><span class="line">   NAME=&quot;enp0s3&quot;</span><br><span class="line">   UUID=&quot;65348731-3dab-47ae-a462-49eb2d7e7035&quot;</span><br><span class="line">   DEVICE=&quot;enp0s3&quot;</span><br><span class="line">   ONBOOT=&quot;yes&quot;</span><br><span class="line"><span class="meta prompt_">   #</span><span class="language-bash"><span class="comment">####静态IP改动部分开始#####</span></span></span><br><span class="line"><span class="meta prompt_">   # </span><span class="language-bash">动态 IP</span></span><br><span class="line"><span class="meta prompt_">   # </span><span class="language-bash">BOOTPROTO=<span class="string">&quot;dhcp&quot;</span></span></span><br><span class="line"><span class="meta prompt_">   # </span><span class="language-bash">静态 IP</span></span><br><span class="line">   BOOTPROTO=&quot;static&quot;</span><br><span class="line">   IPADDR=192.168.1.222</span><br><span class="line">   NETMASK=255.255.255.0</span><br><span class="line">   GATEWAY=192.168.1.1</span><br><span class="line">   DNS1=114.114.114.114</span><br><span class="line">   DNS2=1.2.4.8</span><br></pre></td></tr></table></figure>
+
+<ol start="4">
+<li>添加 DNS 服务 (首选 DNS 服务器和备选 DNS 服务器)</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">vi /etc/resolv.conf</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">Generated by NetworkManager</span></span><br><span class="line">search localdomain</span><br><span class="line">nameserver 114.114.114.114</span><br><span class="line">nameserver 114.114.114.115                             </span><br></pre></td></tr></table></figure>
+
+<ol start="5">
+<li>重启网络服务</li>
+</ol>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">service network restart</span><br><span class="line"></span><br><span class="line">systemctl network restart</span><br></pre></td></tr></table></figure>
+
+<ol start="6">
+<li>静态 IP 无法连接网络问题</li>
+</ol>
+<p>【 虚拟网络编辑器 】</p>
+<p>编辑&gt; 虚拟网络编辑器 &gt; 选择 VMnet8 这一行 &gt; 还原默认设置 &gt; 修改 VMnet8 的参数·</p>
+<p><img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Typora/20250524231653225.png" alt="虚拟网络编辑器"></p>
+<p>【 NAT 设置 】</p>
+<p><img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Typora/20250524231704165.png" alt="NAT设置"></p>
+<p>【DHCP 设置】</p>
+<p><img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Typora/20250524231723463.png" alt="DHCP"></p>
+<p>修改虚拟机网卡配置文件，如&#x2F;etc&#x2F;sysconfig&#x2F;network-scripts&#x2F;ifcfg-ens33，注意，文件名不一定是 ifcfg-ens33，根据您的实际情况决定。</p>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">1）修改BOOTPROTO参数，把地址协议改为静态IP方式。</span></span><br><span class="line">BOOTPROTO=static  # dhcp-动态分配，static-静态分配（重要）</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">2）修改ONBOOT参数，把开机启动选项ONBOOT设置为<span class="built_in">yes</span>。</span></span><br><span class="line">ONBOOT=yes  # 是否开机引导。</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">3）设置DSN服务器的IP，添加以下内容。</span></span><br><span class="line">DNS1=192.168.75.2  # 第1个DSN服务器的IP地址。</span><br><span class="line">DNS2=114.114.114.114  # 第2个DSN服务器的IP地址。</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">4）设置CentOS7的IP地址、子网掩码和网关参数，添加以下内容。</span></span><br><span class="line">IPADDR=192.168.75.129  # IP地址（重要）。</span><br><span class="line">NETMASK=255.255.255.0  # 子网掩码（重要）。</span><br><span class="line">GATEWAY=192.168.75.2   # 网关（重要）。和 NAT 设置一致</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<p>重启网络服务</p>
+<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">service network restart</span><br><span class="line"></span><br><span class="line">systemctl network restart</span><br></pre></td></tr></table></figure>
+
+<h2 id="Deepin-配置-SSH-远程"><a href="#Deepin-配置-SSH-远程" class="headerlink" title="Deepin 配置 SSH 远程"></a>Deepin 配置 SSH 远程</h2><ol>
+<li>安装 ssh 服务</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo su</span><br><span class="line">apt-get install openssh-server</span><br></pre></td></tr></table></figure>
+
+<ol start="2">
+<li>修改配置文件</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">vi /etc/ssh/sshd_config</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">Authentication:</span></span><br><span class="line">LoginGraceTime 2m</span><br><span class="line"><span class="meta prompt_">#</span><span class="language-bash">PermitRootLogin prohibit-password</span></span><br><span class="line">PermitRootLogin yes  # 允许 root 用户登录</span><br><span class="line">StrictModes yes</span><br></pre></td></tr></table></figure>
+
+<ol start="3">
+<li>重启 SSH 服务端</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo /etc/init.d/ssh start </span><br><span class="line">或者 </span><br><span class="line">service ssh start</span><br></pre></td></tr></table></figure>
+
+<h2 id="CentOS-配置-SSH-远程"><a href="#CentOS-配置-SSH-远程" class="headerlink" title="CentOS 配置 SSH 远程"></a>CentOS 配置 SSH 远程</h2><ol>
+<li>安装 ssh 服务</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo su</span><br><span class="line">apt-get install openssh-server</span><br></pre></td></tr></table></figure>
+
+<ol start="2">
+<li>修改配置文件</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">vi /etc/ssh/sshd_config</span><br><span class="line">Port=22</span><br><span class="line">ListenAddress 0:0:0:0</span><br><span class="line">ListenAddress : :</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">Authentication:</span></span><br><span class="line">LoginGraceTime 2m</span><br><span class="line"><span class="meta prompt_">#</span><span class="language-bash">PermitRootLogin prohibit-password</span></span><br><span class="line">PermitRootLogin yes  # 允许 root 用户登录</span><br><span class="line">StrictModes yes</span><br><span class="line"></span><br><span class="line">PasswordAuthentication yes 开启用户名以及密码进行验证</span><br></pre></td></tr></table></figure>
+
+<ol start="3">
+<li>重启 SSH 服务端</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">service sshd start</span><br></pre></td></tr></table></figure>
+
+<h2 id="Yum-源配置"><a href="#Yum-源配置" class="headerlink" title="Yum 源配置"></a>Yum 源配置</h2><ol>
+<li>安装 wget</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">yum install -y wget</span><br></pre></td></tr></table></figure>
+
+<ol start="2">
+<li>备份&#x2F;etc&#x2F;yum.repos.d&#x2F;CentOS-Base.repo 文件</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">cd /etc/yum.repos.d/</span><br><span class="line"></span><br><span class="line">mv CentOS-Base.repo CentOS-Base.repo.back</span><br></pre></td></tr></table></figure>
+
+<ol start="3">
+<li>下载阿里云的 Centos-6.repo 文件</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">wget -O CentOS-Base.repo http://mirrors.aliyun.com/repo/Centos-7.repo</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash"></span></span><br><span class="line"><span class="language-bash">curl -o /etc/yum.repos.d/CentOS-Base.repo http://mirrors.aliyun.com/repo/Centos-7.repo</span></span><br></pre></td></tr></table></figure>
+
+<ol start="4">
+<li>重新加载 yum</li>
+</ol>
+<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">yum clean all</span><br><span class="line">yum makecache</span><br></pre></td></tr></table></figure>
+
+<h2 id="Linux-找回-Root-密码"><a href="#Linux-找回-Root-密码" class="headerlink" title="Linux 找回 Root 密码"></a>Linux 找回 Root 密码</h2><blockquote>
+<p>操作系统：centOS 6.7</p>
+</blockquote>
+<ol>
+<li><p>重启服务器，在进入系统之前按 Esc 键，会进入下面界面；</p>
+<p> <img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Obsidian/20250718205203536.webp"></p>
+</li>
+<li><p>按 e 键出现下面界面，</p>
+<p> <img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Obsidian/20250718205203537.webp"></p>
+</li>
+<li><p>光标移至第二项，然后再按 e 键出现下面界面</p>
+<p> <img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Obsidian/20250718205203538.webp"></p>
+</li>
+<li><p>输入一个空格，再输入一个 1，回车之后，会出现下面界面、</p>
+</li>
+</ol>
+<p>  <img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Obsidian/20250718205203539.webp"></p>
+<ol start="5">
+<li>光标移至第二项，继续按 b 键，系统会自动重启，进入单用户模式，现在可以重置 root 密码了。</li>
+<li>命令行输入：passwd root 回车</li>
+<li>输入新密码 dh-12345556 回车，输入的密码是隐式的，看不见</li>
+<li>输入确认密码，回车，也是隐式的，看到 <code>pass:all authentication tokens updated succcessfully</code> 一行，说明已经修改成功。</li>
+<li>现在重启系统，输入 shutdown –r now,回车，系统重启，输入 root&#x2F;dh-qQ3j!soft,系统登录成功。</li>
+</ol>
+<h2 id="Linux-逻辑卷操作"><a href="#Linux-逻辑卷操作" class="headerlink" title="Linux 逻辑卷操作"></a>Linux 逻辑卷操作</h2><h3 id="物理卷、卷组、逻辑卷介绍"><a href="#物理卷、卷组、逻辑卷介绍" class="headerlink" title="物理卷、卷组、逻辑卷介绍"></a>物理卷、卷组、逻辑卷介绍</h3><p><strong>PE：</strong> 卷的最小单位，默认 4M 大小</p>
+<p><strong>PV：</strong> 物理卷，如果要使用逻辑卷，第一步操作就是将磁盘格式化成 PV</p>
+<p><strong>VG：</strong> 卷组，VG 就是将很多 PE 组合成一个卷组</p>
+<p><strong>LV：</strong> 逻辑卷，逻辑卷最终是给用户使用的，前面的操作都是为创建逻辑卷做准备，创建 LV 大小不能大于 VG 剩余空间</p>
+<h3 id="逻辑卷挂载"><a href="#逻辑卷挂载" class="headerlink" title="逻辑卷挂载"></a>逻辑卷挂载</h3><ol>
+<li>将创建好的卷组 <code>/dev/mapper/vg_storage31245-lv_home</code> 挂载到 <code>/home</code> 上</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mount /dev/mapper/vg_storage31245-lv_home /home</span><br></pre></td></tr></table></figure>
+
+<ol start="2">
+<li>查看挂载情况</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mount | grep home</span><br></pre></td></tr></table></figure>
+
+<ol start="3">
+<li>便于服务器重启自动挂载，需将创建好的文件系统挂载信息添加到&#x2F;etc&#x2F;fstab 里</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">vim /etc/fstab</span><br></pre></td></tr></table></figure>
+
+<h3 id="扩展逻辑卷"><a href="#扩展逻辑卷" class="headerlink" title="扩展逻辑卷"></a>扩展逻辑卷</h3><p>逻辑卷 home 不够用，用已建好的卷组 <code>/dev/mapper/vg_storage31245-lv_home</code> 扩展 home</p>
+<p>给逻辑卷增加空间不会影响以前的数据，所以无需卸载，直接通过命令</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">lvextend -L +100G /dev/mapper/vg_storage31245-lv_home </span><br></pre></td></tr></table></figure>
+
+<p>或</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">lvextend -l 120G /dev/mapper/vg_storage31245-lv_home</span><br></pre></td></tr></table></figure>
+
+<p>设置完成后，要用 <code>resize2fs</code> 命令来同步文件系统</p>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">resize2fs /dev/mapper/vg_storage31245-lv_home</span><br></pre></td></tr></table></figure>
+
+<h3 id="逻辑卷空间释放给其他逻辑卷使用"><a href="#逻辑卷空间释放给其他逻辑卷使用" class="headerlink" title="逻辑卷空间释放给其他逻辑卷使用"></a>逻辑卷空间释放给其他逻辑卷使用</h3><p>释放逻辑卷 <code>/pic</code> 空间给逻辑卷 <code>/home</code> 使用</p>
+<ol>
+<li>卸载逻辑卷 pic (<code>fuser -m /pic</code> 查看哪些进程在使用 &#x2F;pic，用 kill 杀掉)</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">umount /pic</span><br></pre></td></tr></table></figure>
+
+<ol start="2">
+<li>通过 <code>e2fsck</code> 命令监测逻辑卷上空余的空间</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">e2fsck -f /dev/mapper/vg_storage31245-lv_pic</span><br></pre></td></tr></table></figure>
+
+<ol start="3">
+<li>使用 <code>resize2fs</code> 将文件系统减少到 452G</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">resize2fs /dev/mapper/vg_storage31245-lv_pic 452G</span><br></pre></td></tr></table></figure>
+
+<ol start="4">
+<li>使用 <code>lvreduce</code> 将逻辑卷减少到 452G。(文件系统要和逻辑卷大小一致，逻辑卷大会造成空间浪费，逻辑卷小数据会有问题)</li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">lvreduce -L 452G /dev/mapper/vg_storage31245-lv_pic</span><br></pre></td></tr></table></figure>
+
+<ol start="5">
+<li>使用 <code>mount</code> 命令重新挂载 <code>/pic</code></li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mount /dev/mapper/vg_storage31245-lv_pic /pic</span><br></pre></td></tr></table></figure>
+
+<ol start="6">
+<li>将释放出的空间加给 <code>/home</code></li>
+</ol>
+<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">lvextend -L 220G /dev/mapper/vg_storage31245-lv_home</span><br><span class="line"></span><br><span class="line">resize2fs /dev/mapper/vg_storage31245-lv_home 220G</span><br></pre></td></tr></table></figure>
+]]></content>
+      <categories>
+        <category>操作系统</category>
+      </categories>
+      <tags>
+        <tag>操作系统</tag>
+        <tag>Linux</tag>
       </tags>
   </entry>
   <entry>
@@ -19779,31 +20699,6 @@
       </tags>
   </entry>
   <entry>
-    <title>Hello World</title>
-    <url>/posts/4a17b156/</url>
-    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-New-post"><a href="#Create-a-New-post" class="headerlink" title="Create a New post"></a>Create a New post</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h3 id="Run-Server"><a href="#Run-Server" class="headerlink" title="Run Server"></a>Run Server</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">hexo server</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
-<h3 id="Generate-Static-Files"><a href="#Generate-Static-Files" class="headerlink" title="Generate Static Files"></a>Generate Static Files</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">hexo generate</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h3 id="Deploy-to-Remote-Sites"><a href="#Deploy-to-Remote-Sites" class="headerlink" title="Deploy to Remote Sites"></a>Deploy to Remote Sites</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">hexo deploy</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
-]]></content>
-      <categories>
-        <category>博客搭建</category>
-      </categories>
-      <tags>
-        <tag>Hexo</tag>
-        <tag>博客搭建</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>接口自动化规范</title>
     <url>/posts/b0a9870a/</url>
     <content><![CDATA[<h2 id="1-提测评审流程"><a href="#1-提测评审流程" class="headerlink" title="1. 提测评审流程"></a>1. 提测评审流程</h2><p><img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Obsidian/20250718212842653.webp"></p>
@@ -22459,901 +23354,6 @@
       </categories>
       <tags>
         <tag>投资</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Windows 常用 DOS 命令</title>
-    <url>/posts/6b7ef836/</url>
-    <content><![CDATA[<h2 id="网络命令"><a href="#网络命令" class="headerlink" title="网络命令"></a>网络命令</h2><ol>
-<li>查看以太网物理地址（MAC）</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line">ipconfig /all</span><br></pre></td></tr></table></figure>
-
-<ol start="2">
-<li>IP 地址与物理地址的对应关系</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line">arp <span class="literal">-a</span></span><br></pre></td></tr></table></figure>
-
-<ol start="3">
-<li>目标主机的连通状态</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line">ping [ <span class="type">IP</span> ]</span><br></pre></td></tr></table></figure>
-
-<ol start="4">
-<li>跟踪路径（跟踪本机到目标主机经过的路由）</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line">tracert [ <span class="type">IP</span> ]</span><br></pre></td></tr></table></figure>
-
-<h2 id="控制台命令"><a href="#控制台命令" class="headerlink" title="控制台命令"></a>控制台命令</h2><ol start="5">
-<li>清屏</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cls</span></span><br></pre></td></tr></table></figure>
-
-<h2 id="目录操作"><a href="#目录操作" class="headerlink" title="目录操作"></a>目录操作</h2><ol start="6">
-<li>切换盘符</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line">E:</span><br></pre></td></tr></table></figure>
-
-<ol start="7">
-<li>进入对应目录</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> [ <span class="type">file</span> <span class="type">path</span> ]</span><br></pre></td></tr></table></figure>
-
-<ol start="8">
-<li>显示文件目录内容</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">dir</span></span><br></pre></td></tr></table></figure>
-
-<ol start="9">
-<li>目录返回</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">cd</span> ..   <span class="comment"># 返回上级目录</span></span><br><span class="line"><span class="built_in">cd</span> \    <span class="comment"># 返回当前盘符根目录</span></span><br></pre></td></tr></table></figure>
-
-<ol start="10">
-<li>新建目录</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">md</span> [ <span class="type">file</span> <span class="type">name</span> ]</span><br></pre></td></tr></table></figure>
-
-<ol start="11">
-<li>删除目录（不可以有内容）</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">rd</span> [ <span class="type">file</span> <span class="type">name</span> ]</span><br></pre></td></tr></table></figure>
-
-<h2 id="文件操作"><a href="#文件操作" class="headerlink" title="文件操作"></a>文件操作</h2><ol start="12">
-<li>修改文件大小（将其他文件的大小合并到需要扩充的文件）</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_">$ </span><span class="language-bash">copy img.jpg /b + music.mp3 10Mimg.jpg</span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">copy 原图名称 /b + 需要扩充的文件名称 新图名称</span></span><br></pre></td></tr></table></figure>
-
-<ol start="13">
-<li>复制文件</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">copy</span> [ <span class="type">file</span> <span class="type">name</span> ]</span><br></pre></td></tr></table></figure>
-
-<ol start="14">
-<li>剪切文件</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">move</span> [ <span class="type">file</span> <span class="type">name</span> ]</span><br></pre></td></tr></table></figure>
-
-<ol start="15">
-<li>删除文件</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">del</span> [ <span class="type">file</span> <span class="type">name</span> ]</span><br></pre></td></tr></table></figure>
-
-<ol start="16">
-<li>删除文件夹内所有文件（不包含文件夹）</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line"><span class="built_in">del</span> *.* </span><br></pre></td></tr></table></figure>
-
-<ol start="17">
-<li>格式化数据盘（危险操作，会清空指定盘数据）</li>
-</ol>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line">format E:</span><br></pre></td></tr></table></figure>
-]]></content>
-      <categories>
-        <category>操作系统</category>
-      </categories>
-      <tags>
-        <tag>Windows</tag>
-        <tag>Dos</tag>
-        <tag>操作系统</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Windows 常见问题</title>
-    <url>/posts/e3ba8429/</url>
-    <content><![CDATA[<h2 id="重装系统后，风扇转速不正常"><a href="#重装系统后，风扇转速不正常" class="headerlink" title="重装系统后，风扇转速不正常"></a>重装系统后，风扇转速不正常</h2><blockquote>
-<p>异常状态：开机、打开应用、打开网页，风扇狂转</p>
-</blockquote>
-<p>解决： BIOS t 调整风扇转速（PWM 模式）</p>
-<p>风冷 &amp; CPU &amp; 机箱：</p>
-<ul>
-<li>[ 60 度, 40% ]</li>
-<li>[ 70 度, 60% ]</li>
-<li>[ 75 度, 80% ]</li>
-<li>[ 80 度, 100% ]<br>水冷：</li>
-<li>[ 60 度, 70% ]</li>
-<li>[ 80 度, 100% ]</li>
-</ul>
-<h2 id="Windows-清理"><a href="#Windows-清理" class="headerlink" title="Windows 清理"></a>Windows 清理</h2><h3 id="清理-WinSxS-文件夹"><a href="#清理-WinSxS-文件夹" class="headerlink" title="清理 WinSxS 文件夹"></a>清理 WinSxS 文件夹</h3><p>在 powershell 窗口中输入命令：</p>
-<figure class="highlight powershell"><table><tr><td class="code"><pre><span class="line">dism.exe /online /Cleanup<span class="literal">-Image</span> /StartComponentCleanup</span><br></pre></td></tr></table></figure>
-
-<h2 id="让英文文件夹显示的是中文名称"><a href="#让英文文件夹显示的是中文名称" class="headerlink" title="让英文文件夹显示的是中文名称"></a>让英文文件夹显示的是中文名称</h2><p>desktop.ini 文件配置：</p>
-<p><code>[.ShellClassInfo]</code></p>
-<p>LocalizedResourceName&#x3D;公共</p>
-<p>在上层文件夹中用 cmd 执行 “attrib +s 文件夹名称 “</p>
-<figure class="highlight cmd"><table><tr><td class="code"><pre><span class="line"><span class="built_in">attrib</span> +s 文件夹名称</span><br></pre></td></tr></table></figure>
-
-<h2 id="删除启动项"><a href="#删除启动项" class="headerlink" title="删除启动项"></a>删除启动项</h2><figure class="highlight cmd"><table><tr><td class="code"><pre><span class="line"># 命令 BCDEDIT</span><br><span class="line">Windows 启动管理器</span><br><span class="line">--------------------</span><br><span class="line">标识符                  &#123;bootmgr&#125;</span><br><span class="line">device                  partition=\Device\HarddiskVolume9</span><br><span class="line"><span class="built_in">path</span>                    \EFI\Microsoft\Boot\bootmgfw.efi</span><br><span class="line">description             Windows Boot Manager</span><br><span class="line">locale                  zh-CN</span><br><span class="line">inherit                 &#123;globalsettings&#125;</span><br><span class="line">default                 &#123;current&#125;</span><br><span class="line">resumeobject            &#123;<span class="number">907</span>d43ff-<span class="number">8158</span>-<span class="number">11</span>ef-<span class="number">88</span>fc-bf160908ff95&#125;</span><br><span class="line">displayorder            &#123;current&#125;</span><br><span class="line">                        &#123;<span class="number">88888866</span>-<span class="number">7880</span>-<span class="number">46</span>de-<span class="number">8439</span>-<span class="number">4</span>fc3d0fb4ce6&#125;</span><br><span class="line">toolsdisplayorder       &#123;memdiag&#125;</span><br><span class="line">timeout                 <span class="number">30</span></span><br><span class="line"></span><br><span class="line">Windows 启动加载器</span><br><span class="line">-------------------</span><br><span class="line">标识符                  &#123;current&#125;</span><br><span class="line">device                  partition=C:</span><br><span class="line"><span class="built_in">path</span>                    \Windows\system32\winload.efi</span><br><span class="line">description             Windows <span class="number">10</span></span><br><span class="line">locale                  zh-CN</span><br><span class="line">inherit                 &#123;bootloadersettings&#125;</span><br><span class="line">recoverysequence        &#123;<span class="number">5</span>b7a3d51-<span class="number">03</span>d5-<span class="number">11</span>ef-<span class="number">95</span>bc-d36910f8673c&#125;</span><br><span class="line">displaymessageoverride  Recovery</span><br><span class="line">recoveryenabled         Yes</span><br><span class="line">isolatedcontext         Yes</span><br><span class="line">allowedinmemorysettings <span class="number">0</span>x15000075</span><br><span class="line">osdevice                partition=C:</span><br><span class="line">systemroot              \Windows</span><br><span class="line">resumeobject            &#123;<span class="number">5</span>b7a3d4f-<span class="number">03</span>d5-<span class="number">11</span>ef-<span class="number">95</span>bc-d36910f8673c&#125;</span><br><span class="line">nx                      OptIn</span><br><span class="line">bootmenupolicy          Standard</span><br><span class="line"></span><br><span class="line">Windows 启动加载器</span><br><span class="line">-------------------</span><br><span class="line">标识符                  &#123;<span class="number">88888866</span>-<span class="number">7880</span>-<span class="number">46</span>de-<span class="number">8439</span>-<span class="number">4</span>fc3d0fb4ce6&#125;</span><br><span class="line">device                  ramdisk=[C:]\WEPE\WEPE64.WIM,&#123;<span class="number">888885</span>bd-e62a-<span class="number">4</span>d9f-b133-f2551f11e866&#125;</span><br><span class="line"><span class="built_in">path</span>                    \windows\system32\boot\winload.efi</span><br><span class="line">description             微 PE 工具箱</span><br><span class="line">osdevice                ramdisk=[C:]\WEPE\WEPE64.WIM,&#123;<span class="number">888885</span>bd-e62a-<span class="number">4</span>d9f-b133-f2551f11e866&#125;</span><br><span class="line">systemroot              \windows</span><br><span class="line">nx                      OptIn</span><br><span class="line">pae                     ForceEnable</span><br><span class="line">detecthal               Yes</span><br><span class="line">winpe                   Yes</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<p>删除启动项</p>
-<figure class="highlight cmd"><table><tr><td class="code"><pre><span class="line">bcdedit /delete &#123;<span class="number">907</span>d4400-<span class="number">8158</span>-<span class="number">11</span>ef-<span class="number">88</span>fc-bf160908ff95&#125;</span><br></pre></td></tr></table></figure>
-
-<h2 id="Windows-定时任务（怎么开机就执行-Bat-文件）"><a href="#Windows-定时任务（怎么开机就执行-Bat-文件）" class="headerlink" title="Windows 定时任务（怎么开机就执行 Bat 文件）"></a>Windows 定时任务（怎么开机就执行 Bat 文件）</h2><h3 id="方法一：将脚本放入「启动」文件夹"><a href="#方法一：将脚本放入「启动」文件夹" class="headerlink" title="方法一：将脚本放入「启动」文件夹"></a><strong>方法一：将脚本放入「启动」文件夹</strong></h3><p><strong>特点</strong>：简单快捷，但需用户登录后执行。</p>
-<p>​<strong>​步骤​</strong>​：</p>
-<ol>
-<li><strong>打开启动文件夹</strong>：<ul>
-<li>按 <code>Win + R</code>，输入 <code>shell:startup</code> 回车</li>
-</ul>
-</li>
-<li><strong>创建脚本快捷方式</strong>：<ul>
-<li>将你的 <code>.bat</code> 文件<strong>复制</strong>到该文件夹，或右键选择「新建快捷方式」。</li>
-<li>若需管理员权限，右键快捷方式 → <strong>属性</strong> → <strong>高级</strong> → 勾选 <strong>用管理员身份运行</strong>。</li>
-</ul>
-</li>
-</ol>
-<hr>
-<h3 id="方法二：通过任务计划程序（目前使用）"><a href="#方法二：通过任务计划程序（目前使用）" class="headerlink" title="方法二：通过任务计划程序（目前使用）"></a><strong>方法二：通过任务计划程序</strong>（目前使用）</h3><p><strong>特点</strong>：可设置开机自动执行（无需登录）、管理员权限、后台静默运行。</p>
-<p>​<strong>​步骤​</strong>​：</p>
-<ol>
-<li><strong>打开任务计划程序</strong>：<ul>
-<li>按 <code>Win + R</code>，输入 <code>taskschd.msc</code> 回车。</li>
-</ul>
-</li>
-<li><strong>创建新任务</strong>：<ul>
-<li>右侧点击 <strong>创建任务</strong> → 输入名称（如 <code>AutoRun BAT</code>）。</li>
-</ul>
-</li>
-<li><strong>设置触发器</strong>：<ul>
-<li><strong>新建</strong> → 选择 <strong>登录时</strong> 或 <strong>启动时</strong>（启动时需管理员权限）。</li>
-</ul>
-</li>
-<li><strong>设置操作</strong>：<ul>
-<li><strong>新建</strong> → 操作选择 <strong>启动程序</strong> → 浏览选择你的 <code>.bat</code> 文件。</li>
-<li>若需隐藏窗口：添加参数 <code>cmd /c &quot;你的脚本.bat&quot;</code>，并在 <strong>起始于</strong> 填写脚本所在目录。</li>
-</ul>
-</li>
-<li><strong>配置权限</strong>：<ul>
-<li><strong>常规</strong> → 勾选 <strong>不管用户是否登录都要运行</strong> 和 <strong>使用最高权限</strong>。</li>
-</ul>
-</li>
-<li><strong>保存任务</strong> → 重启测试。</li>
-</ol>
-<hr>
-<h3 id="方法三：修改注册表"><a href="#方法三：修改注册表" class="headerlink" title="方法三：修改注册表"></a><strong>方法三：修改注册表</strong></h3><p><strong>特点</strong>：直接写入系统启动项，但需谨慎操作。</p>
-<p>​<strong>​步骤​</strong>​：</p>
-<ol>
-<li><p>按 <code>Win + R</code>，输入 <code>regedit</code> 回车。</p>
-</li>
-<li><p>导航到注册表路径：HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Run</p>
-</li>
-<li><p><strong>新建字符串值</strong>：</p>
-<ul>
-<li>右键空白处 → <strong>新建</strong> → <strong>字符串值</strong> → 名称自定义（如 <code>AutoRunBAT</code>）。</li>
-<li>双击该值，在 <strong>数值数据</strong> 中填写脚本绝对路径（如 <code>&quot;C:\Scripts\your_script.bat&quot;</code>）。</li>
-</ul>
-</li>
-<li><p>重启生效。</p>
-</li>
-</ol>
-<hr>
-<h3 id="方法四：组策略编辑器（专业版-企业版）"><a href="#方法四：组策略编辑器（专业版-企业版）" class="headerlink" title="方法四：组策略编辑器（专业版&#x2F;企业版）"></a><strong>方法四：组策略编辑器（专业版&#x2F;企业版）</strong></h3><p><strong>特点</strong>：适合企业环境集中管理。</p>
-<p>​<strong>​步骤​</strong>​：</p>
-<ol>
-<li>按 <code>Win + R</code>，输入 <code>gpedit.msc</code> 回车。</li>
-<li>导航到路径：计算机配置 → Windows 设置 → 脚本（启动&#x2F;关机）</li>
-<li><strong>双击「启动」</strong> → <strong>添加</strong> → 浏览选择你的 <code>.bat</code> 文件。</li>
-<li>重启生效。</li>
-</ol>
-<h2 id="Microsoft-Visual-C-Redistributable"><a href="#Microsoft-Visual-C-Redistributable" class="headerlink" title="Microsoft Visual C++ Redistributable"></a>Microsoft Visual C++ Redistributable</h2><p>Microsoft Visual C++ 2008 Redistributable:</p>
-<p><a href="https://www.microsoft.com/zh-cn/download/details.aspx?id=26368">https://www.microsoft.com/zh-cn/download/details.aspx?id=26368</a></p>
-<p>Microsoft Visual C++ 2010 Redistributable:</p>
-<p><a href="https://www.microsoft.com/zh-cn/download/details.aspx?id=26999">https://www.microsoft.com/zh-cn/download/details.aspx?id=26999</a></p>
-<p>Microsoft Visual C++ 2012 Redistributable:</p>
-<p><a href="https://www.microsoft.com/zh-cn/download/details.aspx?id=30679">https://www.microsoft.com/zh-cn/download/details.aspx?id=30679</a></p>
-<p>Microsoft Visual C++ 2013 Redistributable:</p>
-<p><a href="https://www.microsoft.com/zh-cn/download/details.aspx?id=40784">https://www.microsoft.com/zh-cn/download/details.aspx?id=40784</a></p>
-<p>Microsoft Visual C++ 2015&#x2F;2017&#x2F;2019 Redistributable:</p>
-<p><a href="https://support.microsoft.com/zh-cn/help/2977003/the-latest-supported-visual-c-downloads">https://support.microsoft.com/zh-cn/help/2977003/the-latest-supported-visual-c-downloads</a></p>
-<p>在 64 位平台上，请下载并安装 vcredist_x64.exe。</p>
-<p>在 32 位平台上，请下载并安装 vcredist_x86.exe。</p>
-]]></content>
-      <categories>
-        <category>操作系统</category>
-      </categories>
-      <tags>
-        <tag>Windows</tag>
-        <tag>操作系统</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Linux 常用命令</title>
-    <url>/posts/817c7d82/</url>
-    <content><![CDATA[<p><strong>[ 命令格式 ]</strong></p>
-<ul>
-<li>命令 [ 选项 ][ 参数 ]</li>
-<li>例： ls -la &#x2F;home</li>
-</ul>
-<h2 id="目录处理命令"><a href="#目录处理命令" class="headerlink" title="目录处理命令"></a>目录处理命令</h2><ul>
-<li>ls<ul>
-<li>原意： list</li>
-<li>功能： 显示目录文件</li>
-<li>选项： -a： 显示所有文件 (all)，-l： 显示详细信息 (long)</li>
-<li>参数： 路径（非必填）</li>
-<li>语法： ls -la &#x2F;home</li>
-</ul>
-</li>
-<li>cd<ul>
-<li>原意： change directory</li>
-<li>功能： 切换目录</li>
-<li>参数： 路径</li>
-<li>语法： cd &#x2F;home (绝对路径) 或者 cd admin (相对路径)</li>
-</ul>
-</li>
-<li>pwd<ul>
-<li>原意： print working directory</li>
-<li>功能： 显示当前目录</li>
-<li>语法： pwd</li>
-</ul>
-</li>
-<li>mkdir<ul>
-<li>原意： make directories</li>
-<li>功能： 创建空目录</li>
-<li>选项： -p： 递归创建 (可以创建不存在的目录，如： &#x2F;home&#x2F;admin&#x2F;document&#x2F;work)</li>
-<li>参数： 目录名</li>
-<li>语法： mkdir -p [目录名]</li>
-</ul>
-</li>
-<li>cp<ul>
-<li>原意： copy</li>
-<li>功能： 复制文件或目录</li>
-<li>选项： -r： 复制目录，-p： 保留文件属性 copy(保留创建时间等)</li>
-<li>参数： [原文件或目录][目标目录]</li>
-<li>语法： cp -rp [原文件或目录][目标目录]</li>
-</ul>
-</li>
-<li>mv<ul>
-<li>原意： move</li>
-<li>功能： 剪切文件或者改文件名</li>
-<li>参数： [原文件或目录][目标目录] 或者 [原文件名][修改文件名]</li>
-<li>语法： mv [原文件或目录][目标目录]</li>
-</ul>
-</li>
-<li>rm<ul>
-<li>原意： remove</li>
-<li>功能： 删除文件或目录</li>
-<li>选项： -r： 删除目录，-f： 强制删除</li>
-<li>参数： 文件或目录</li>
-<li>语法： rm -rf [文件或目录] &#x3D;&#x3D;&gt; 强制删除</li>
-</ul>
-</li>
-<li>rmdir<ul>
-<li>原意： remove empty directories</li>
-<li>功能： 删除空目录</li>
-<li>语法： rmdir [空目录]</li>
-</ul>
-</li>
-</ul>
-<h2 id="文件处理命令"><a href="#文件处理命令" class="headerlink" title="文件处理命令"></a>文件处理命令</h2><ul>
-<li>touch<ul>
-<li>功能： 创建空文件</li>
-<li>语法： touch [文件名]</li>
-</ul>
-</li>
-<li>cat<ul>
-<li>功能： 显示文件内容</li>
-<li>选项： -n 显示行号</li>
-<li>语法： cat [文件名]</li>
-</ul>
-</li>
-<li>tac<ul>
-<li>功能： 反向显示文件内容</li>
-<li>选项： -n 显示行号</li>
-<li>语法： tac [文件名]</li>
-</ul>
-</li>
-<li>more<ul>
-<li>功能： 分页显示文件内容</li>
-<li>语法： more [文件名]</li>
-<li>操作： 空格 &#x3D;&gt; 换页; Enter &#x3D;&gt; 换行; Q &#x3D;&gt; 退出; （B &#x3D;&gt; 上翻）</li>
-</ul>
-</li>
-<li>ln<ul>
-<li>原意： link</li>
-<li>功能： 创建软链接 (快捷方式) 或硬链接 (复制文件，文件内容动态变化)</li>
-<li>选项： -s： 创建软链接</li>
-<li>语法： ln -s [原文件或目录][目标文件或目录] &#x3D;&#x3D;&gt; 软链接; ln [原文件或目录][目标文件或目录] &#x3D;&#x3D;&gt; 硬链接;</li>
-</ul>
-</li>
-<li>less<ul>
-<li>功能： 分页显示文件内容</li>
-<li>语法： less [文件名]</li>
-<li>操作： 空格 &#x3D;&gt; 换页; Enter &#x3D;&gt; 换行; Q &#x3D;&gt; 退出; B &#x3D;&gt; 向上翻页</li>
-</ul>
-</li>
-<li>head<ul>
-<li>功能： 显示文件前面几行</li>
-<li>选项： -n： 指定行数</li>
-<li>语法： head -n 10 [文件名]</li>
-</ul>
-</li>
-<li>tail<ul>
-<li>功能： 显示文件后面几行</li>
-<li>选项： -n： 指定行数; -f： 动态显示文件末尾的内容</li>
-<li>语法： tail -n 10 [文件名]</li>
-</ul>
-</li>
-</ul>
-<h2 id="文件搜索命令"><a href="#文件搜索命令" class="headerlink" title="文件搜索命令"></a>文件搜索命令</h2><ul>
-<li><p>find</p>
-<ul>
-<li><p>功能： 文件搜索</p>
-</li>
-<li><p>语法： find [搜素范围][匹配条件] [搜素内容]</p>
-</li>
-<li><p>例： find &#x2F;home -name log.md (搜素 log.md 文件)</p>
-<blockquote>
-<p>[ 匹配条件 ]</p>
-<ul>
-<li><p>name： 名称搜素</p>
-</li>
-<li><p>size： 文件大小搜素 (按块搜素，1 块 &#x3D; 0.5k，00M &#x3D; 204800 块)</p>
-</li>
-<li><p>+n(+204800) 大于 204800</p>
-</li>
-<li><p>-n</p>
-</li>
-<li><p>n 等于</p>
-</li>
-<li><p>type： 文件类型</p>
-</li>
-</ul>
-</blockquote>
-</li>
-</ul>
-</li>
-<li><p>grep</p>
-<ul>
-<li>功能： 在文件中搜索字符串匹配的行并输出</li>
-<li>选项： -i 不区分大小写; -v 排除指定字符串</li>
-<li>语法： grep -iv [指定字符串][文件]</li>
-</ul>
-</li>
-<li><p>locate</p>
-<ul>
-<li>功能： 在文件资料库中查找文件</li>
-<li>语法： locate [文件名]</li>
-</ul>
-</li>
-<li><p>which</p>
-<ul>
-<li>功能： 搜索命令所在目录及别名信息</li>
-<li>语法： which [命令]</li>
-</ul>
-</li>
-<li><p>whereis</p>
-<ul>
-<li>功能： 搜索命令所在目录以及帮助文档路径</li>
-<li>语法： whereis [命令]</li>
-</ul>
-</li>
-</ul>
-<h2 id="帮助命令"><a href="#帮助命令" class="headerlink" title="帮助命令"></a>帮助命令</h2><ul>
-<li>man<ul>
-<li>功能： 获取帮助信息</li>
-<li>语法： man [命令或帮助文件]</li>
-</ul>
-</li>
-<li>help<ul>
-<li>功能： 获取 shell 内置命令的帮助信息</li>
-<li>语法： help [内置命令]</li>
-</ul>
-</li>
-</ul>
-<h2 id="权限管理命令"><a href="#权限管理命令" class="headerlink" title="权限管理命令"></a>权限管理命令</h2><ul>
-<li>chmod<ul>
-<li>原意： change mode</li>
-<li>功能： 改变文件或目录的权限</li>
-<li>语法： chmod [ugoa+-&#x3D;rwx][文件或目录]</li>
-<li>例： chmod u-r [文件或目录] &#x3D;&gt; 对文件的所属者去掉 r 权限</li>
-<li>语法： chmod [mode &#x3D; 777][文件或目录] &#x3D;&gt; 给文件设置所有的用户拥有全部的权限</li>
-<li>例： chmod 764 [文件或目录]</li>
-<li>执行权限： 所有用户</li>
-</ul>
-</li>
-</ul>
-<blockquote>
-<p><strong>[ u，g，o，a 分别代表用户 ]</strong></p>
-<ul>
-<li>u： User 所属者</li>
-<li>g： Group 用户组</li>
-<li>o： Other 其他用户</li>
-<li>a： all 所有人</li>
-</ul>
-<p><strong>[ r，w，x 分别代表权限 ]</strong></p>
-<ul>
-<li>r： read 读权限<ul>
-<li>用数字表示 4</li>
-</ul>
-</li>
-<li>w： write 写权限<ul>
-<li>用数字表示 2</li>
-</ul>
-</li>
-<li>x： 执行权限<ul>
-<li>用数字表示 1</li>
-</ul>
-</li>
-<li>每一个文件或目录都会用 rwxrwxrwx 来显示 ugo 三者的权限 (顺序不可变)</li>
-<li>例： rwxrw-r– 指的是 u 拥有所有的权限，g 拥有读写的权限，o 只拥有&gt;读的权限<ul>
-<li>用数字表示： 764（4+2+1，4+2，4）</li>
-</ul>
-</li>
-</ul>
-</blockquote>
-<ul>
-<li>chown<ul>
-<li>原意： change file ownership</li>
-<li>功能： 改变文件或目录的所属者</li>
-<li>语法： chown [用户][文件&#x2F;目录]</li>
-<li>执行权限： root</li>
-</ul>
-</li>
-<li>umask<ul>
-<li>命令英文原意： the user file-creation mask</li>
-<li>显示、设置文件的缺省权限 (默认权限)</li>
-<li>执行权限： 所有用户</li>
-<li>语法： umask [-S] -S 以 rwx 形式显示新建文件的缺省权限</li>
-</ul>
-</li>
-</ul>
-<h2 id="用户管理命令"><a href="#用户管理命令" class="headerlink" title="用户管理命令"></a>用户管理命令</h2><ul>
-<li>useradd<ul>
-<li>功能： 添加新用户</li>
-<li>执行权限： root</li>
-</ul>
-</li>
-<li>passwd<ul>
-<li>功能： 修改密码</li>
-</ul>
-</li>
-<li>who<ul>
-<li>功能： 查看登录用户信息</li>
-</ul>
-</li>
-<li>w<ul>
-<li>功能： 当前用户详细信息</li>
-</ul>
-</li>
-</ul>
-<h2 id="压缩解压命令"><a href="#压缩解压命令" class="headerlink" title="压缩解压命令"></a>压缩解压命令</h2><ul>
-<li>tar<ul>
-<li>功能： 打包文件或目录</li>
-<li>说明： <strong>结合 gzip 命令</strong></li>
-<li>语法： tar -zcf 新的文件名.tar.gz [目标文件或目录] &#x3D;&#x3D;&gt;直接打包压缩</li>
-<li>解压： tar -zxf 文件名.tar.gz</li>
-</ul>
-</li>
-<li>zip<ul>
-<li>功能： 压缩文件或目录</li>
-<li>选项： -r 压缩目录</li>
-<li>语法： zip [新的文件名][目标文件或目录]</li>
-<li>解压： unzip [压缩文件名.zip]</li>
-</ul>
-</li>
-<li>bzip2<ul>
-<li>功能： 打包文件 ()</li>
-<li>选项： -k 保留原文件</li>
-<li>说明： <strong>结合 tar 命令使用</strong></li>
-<li>语法： tar -cjf 新的文件名.tar.bz2 [目标文件或目录] &#x3D;&#x3D;&gt;直接打包压缩</li>
-<li>解压： tar -xjf 文件名.tar.bz2</li>
-</ul>
-</li>
-</ul>
-<h2 id="网络命令"><a href="#网络命令" class="headerlink" title="网络命令"></a>网络命令</h2><ul>
-<li>ping<ul>
-<li>功能： 测试网络连通性</li>
-<li>语法： ping [ip 地址]</li>
-</ul>
-</li>
-<li>last<ul>
-<li>功能： 列出目前和过去登入系统的用户信息</li>
-<li>语法： last</li>
-</ul>
-</li>
-<li>traceroute<ul>
-<li>功能： 显示数据包到主机间的路径</li>
-<li>语法： traceroute [ip 地址 或 域名]</li>
-</ul>
-</li>
-<li>netstat<ul>
-<li>功能： 显示网络相关信息</li>
-<li>语法： netstat</li>
-</ul>
-</li>
-<li>steup<ul>
-<li>功能： 配置网络</li>
-<li>语法： steup</li>
-</ul>
-</li>
-<li>write<ul>
-<li>功能： 给用户发信息</li>
-<li>语法： write [用户名]</li>
-</ul>
-</li>
-<li>wall<ul>
-<li>功能： 发广播信息</li>
-<li>语法： wall</li>
-</ul>
-</li>
-<li>mail<ul>
-<li>功能： 发送电子邮件</li>
-<li>语法： mail [用户名]</li>
-</ul>
-</li>
-</ul>
-<h2 id="关机重启命令"><a href="#关机重启命令" class="headerlink" title="关机重启命令"></a>关机重启命令</h2><ul>
-<li>shutdown [选项] now(时间)<ul>
-<li>-c 取消</li>
-<li>-h 关机</li>
-<li>-r 重启</li>
-</ul>
-</li>
-<li>其他关机<ul>
-<li>halt</li>
-<li>poweroff</li>
-<li>init 0</li>
-</ul>
-</li>
-<li>其他重启<ul>
-<li>reboot</li>
-<li>init 6</li>
-</ul>
-</li>
-<li>扩展</li>
-<li>0 –&gt; 关机</li>
-<li>1 –&gt; 单用户</li>
-<li>2 –&gt; 不完全多用户，不含 nfs 服务</li>
-<li>3 –&gt; 完全多用户</li>
-<li>4 –&gt; 未分配</li>
-<li>5 –&gt; 图形界面</li>
-<li>6 –&gt; 重启</li>
-</ul>
-]]></content>
-      <categories>
-        <category>操作系统</category>
-      </categories>
-      <tags>
-        <tag>操作系统</tag>
-        <tag>Linux</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>linux 软件安装</title>
-    <url>/posts/43da68e1/</url>
-    <content><![CDATA[<h2 id="Linux-环境搭建"><a href="#Linux-环境搭建" class="headerlink" title="Linux 环境搭建"></a>Linux 环境搭建</h2><h3 id="Linux-安装-Java"><a href="#Linux-安装-Java" class="headerlink" title="Linux 安装 Java"></a>Linux 安装 Java</h3><ul>
-<li>查看系统是否安装过 Java</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">yum search java | grep jdk</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>如果有旧版本的 Java，可以用如下方法卸载 Java</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">yum ‐y remove java‐1.8.0‐openjdk*</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>查看 Java 软件包列表</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">yum ‐y list java*</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>下载安装 java1.8 的所有软件包，中途需要输入 y 来确认下载</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">yum install java‐1.8.0‐openjdk*</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>安装成功，输入如下命令检查是否安装成功，如果返回正确的版本号则表示安装成功。</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">java ‐version</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>Java 安装目录</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">/usr/lib/jvm/java‐1.8.0‐openjdk</span><br></pre></td></tr></table></figure>
-
-<h3 id="Linux-安装-MySQL"><a href="#Linux-安装-MySQL" class="headerlink" title="Linux 安装 MySQL"></a>Linux 安装 MySQL</h3><ul>
-<li>使用 wget 获取 rpm 包</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">wget http://repo.mysql.com//mysql57‐community‐release‐el7‐8.noarch.rpm</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>安装 mysql community‐release</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">- yum ‐y install mysql57‐community‐release‐el7‐8.noarch.rpm</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>安装 mysql 服务器</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">yum ‐y install mysql‐community‐server.x86_64</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>启动 MySQL 服务器</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">systemctl start mysqld.service</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>检查 MySQL 服务器的状态</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">systemctl status mysqld.service</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>查看初始化密码</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">grep &#x27;temporary password&#x27; /var/log/mysqld.log</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>使用初始化密码进入数据库</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">mysql ‐uroot ‐p</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>修改密码</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">ALTER USER &#x27;root&#x27;@&#x27;localhost&#x27; IDENTIFIED BY &#x27;简单密码&#x27;;</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>修改密码强度</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">set global validate_password_length=4;</span><br><span class="line"></span><br><span class="line">set global validate_password_policy=0;</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>创建一个可以远程的账号</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">CREATE USER &#x27;root&#x27;@&#x27;%&#x27; IDENTIFIED BY &#x27;root&#x27;;</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>给远程的账号赋予权限</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">GRANT ALL ON _._ TO &#x27;root&#x27;@&#x27;%&#x27;;</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>如果还连不上，请关闭防火墙</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">查看防火墙状态： systemctl status firewalld.service</span><br><span class="line"></span><br><span class="line">执行关闭命令： systemctl stop firewalld.service</span><br><span class="line"></span><br><span class="line">再次执行查看防火墙命令：systemctl status firewalld.service</span><br><span class="line"></span><br><span class="line">执行开机禁用防火墙自启命令  ： systemctl disable firewalld.service</span><br><span class="line"></span><br><span class="line">启动：systemctl start firewalld.service</span><br><span class="line"></span><br><span class="line">防火墙随系统开启启动  ： systemctl enable firewalld.service</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>MySQL 8.0 连不上</li>
-</ul>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">ALTER USER &#x27;root&#x27;@&#x27;%&#x27; IDENTIFIED WITH mysql_native_password BY &#x27;root&#x27;;</span><br></pre></td></tr></table></figure>
-
-<ul>
-<li>详细参考: <a href="https://www.cnblogs.com/zhanyd/p/10001138.html">https://www.cnblogs.com/zhanyd/p/10001138.html</a></li>
-</ul>
-<h3 id="Linux-安装-Redis"><a href="#Linux-安装-Redis" class="headerlink" title="Linux 安装 Redis"></a>Linux 安装 Redis</h3><ul>
-<li>详细参考: <a href="https://www.cnblogs.com/zuidongfeng/p/8032505.html">https://www.cnblogs.com/zuidongfeng/p/8032505.html</a></li>
-<li>启动 redis: (启动目录：&#x2F;root&#x2F;redis-4.0.6&#x2F;src)<ul>
-<li>.&#x2F;redis-server &#x2F;root&#x2F;redis-4.0.6&#x2F;redis.conf()</li>
-</ul>
-</li>
-<li>查看进程： ps -ef | grep redis</li>
-</ul>
-<h3 id="Linux-启动-Jar-包"><a href="#Linux-启动-Jar-包" class="headerlink" title="Linux 启动 Jar 包"></a>Linux 启动 Jar 包</h3><ul>
-<li>创建目录：&#x2F;home&#x2F;webapps&#x2F;testsell (目录可以随便)</li>
-<li>下载 rz<ul>
-<li>yum install lrzsz</li>
-<li>rz 上传文件</li>
-<li>sz 下载文件</li>
-</ul>
-</li>
-<li>启动 jar 包<ul>
-<li>Java -jar sell.jar</li>
-<li>后台启动：nohup Java -jar sell.jar</li>
-<li>指定端口号启动:nohup Java -jar sell.jar –server.port&#x3D;8080</li>
-</ul>
-</li>
-</ul>
-]]></content>
-      <categories>
-        <category>操作系统</category>
-      </categories>
-      <tags>
-        <tag>操作系统</tag>
-        <tag>Linux</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>linux 配置总结</title>
-    <url>/posts/75790305/</url>
-    <content><![CDATA[<h2 id="Linux-配置静态-IP"><a href="#Linux-配置静态-IP" class="headerlink" title="Linux 配置静态 IP"></a>Linux 配置静态 IP</h2><ol>
-<li>安装 ifconfig</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">yum search ifconfig  =&gt; ifconfig 在 net-tools.x86_64 包中</span><br><span class="line"></span><br><span class="line">sudo yum install net-tools.x86_64</span><br></pre></td></tr></table></figure>
-
-<ol start="2">
-<li>查看 IP 信息</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line">ifconfig / ip addr  # 查看IP 和子网掩码</span><br><span class="line">       enp0s3: flags=4163&lt;UP,BROADCAST,RUNNING,MULTICAST&gt;  mtu 1500</span><br><span class="line">           inet 192.168.1.222  netmask 255.255.255.0  broadcast 192.168.1.255</span><br><span class="line">           inet6 fe80::c597:178c:e00f:9029  prefixlen 64  scopeid 0x20&lt;link&gt;</span><br><span class="line">           ether 08:00:27:50:18:58  txqueuelen 1000  (Ethernet)</span><br><span class="line">           RX packets 4306  bytes 313127 (305.7 KiB)</span><br><span class="line">           RX errors 0  dropped 0  overruns 0  frame 0</span><br><span class="line">           TX packets 1243  bytes 225826 (220.5 KiB)</span><br><span class="line">           TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0</span><br><span class="line">route -n # 查看网关 GATEWAY</span><br><span class="line">	[root@localhost etc]# route -n</span><br><span class="line">       Kernel IP routing table</span><br><span class="line">       Destination     Gateway         Genmask         Flags Metric Ref    Use Iface</span><br><span class="line">       0.0.0.0         192.168.1.1     0.0.0.0         UG    100    0        0 enp0s3</span><br><span class="line">       172.17.0.0      0.0.0.0         255.255.0.0     U     0      0        0 docker0</span><br><span class="line">       192.168.1.0     0.0.0.0         255.255.255.0   U     100    0        0 enp0s3</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<ol start="3">
-<li>修改配置文件</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">vi /etc/sysconfig/network-scripts/ifcfg-enp0s3</span><br><span class="line"></span><br><span class="line">TYPE=&quot;Ethernet&quot;</span><br><span class="line">   PROXY_METHOD=&quot;none&quot;</span><br><span class="line">   BROWSER_ONLY=&quot;no&quot;</span><br><span class="line">   DEFROUTE=&quot;yes&quot;</span><br><span class="line">   IPV4_FAILURE_FATAL=&quot;no&quot;</span><br><span class="line">   IPV6INIT=&quot;yes&quot;</span><br><span class="line">   IPV6_AUTOCONF=&quot;yes&quot;</span><br><span class="line">   IPV6_DEFROUTE=&quot;yes&quot;</span><br><span class="line">   IPV6_FAILURE_FATAL=&quot;no&quot;</span><br><span class="line">   IPV6_ADDR_GEN_MODE=&quot;stable-privacy&quot;</span><br><span class="line">   NAME=&quot;enp0s3&quot;</span><br><span class="line">   UUID=&quot;65348731-3dab-47ae-a462-49eb2d7e7035&quot;</span><br><span class="line">   DEVICE=&quot;enp0s3&quot;</span><br><span class="line">   ONBOOT=&quot;yes&quot;</span><br><span class="line"><span class="meta prompt_">   #</span><span class="language-bash"><span class="comment">####静态IP改动部分开始#####</span></span></span><br><span class="line"><span class="meta prompt_">   # </span><span class="language-bash">动态 IP</span></span><br><span class="line"><span class="meta prompt_">   # </span><span class="language-bash">BOOTPROTO=<span class="string">&quot;dhcp&quot;</span></span></span><br><span class="line"><span class="meta prompt_">   # </span><span class="language-bash">静态 IP</span></span><br><span class="line">   BOOTPROTO=&quot;static&quot;</span><br><span class="line">   IPADDR=192.168.1.222</span><br><span class="line">   NETMASK=255.255.255.0</span><br><span class="line">   GATEWAY=192.168.1.1</span><br><span class="line">   DNS1=114.114.114.114</span><br><span class="line">   DNS2=1.2.4.8</span><br></pre></td></tr></table></figure>
-
-<ol start="4">
-<li>添加 DNS 服务 (首选 DNS 服务器和备选 DNS 服务器)</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">vi /etc/resolv.conf</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">Generated by NetworkManager</span></span><br><span class="line">search localdomain</span><br><span class="line">nameserver 114.114.114.114</span><br><span class="line">nameserver 114.114.114.115                             </span><br></pre></td></tr></table></figure>
-
-<ol start="5">
-<li>重启网络服务</li>
-</ol>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">service network restart</span><br><span class="line"></span><br><span class="line">systemctl network restart</span><br></pre></td></tr></table></figure>
-
-<ol start="6">
-<li>静态 IP 无法连接网络问题</li>
-</ol>
-<p>【 虚拟网络编辑器 】</p>
-<p>编辑&gt; 虚拟网络编辑器 &gt; 选择 VMnet8 这一行 &gt; 还原默认设置 &gt; 修改 VMnet8 的参数·</p>
-<p><img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Typora/20250524231653225.png" alt="虚拟网络编辑器"></p>
-<p>【 NAT 设置 】</p>
-<p><img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Typora/20250524231704165.png" alt="NAT设置"></p>
-<p>【DHCP 设置】</p>
-<p><img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Typora/20250524231723463.png" alt="DHCP"></p>
-<p>修改虚拟机网卡配置文件，如&#x2F;etc&#x2F;sysconfig&#x2F;network-scripts&#x2F;ifcfg-ens33，注意，文件名不一定是 ifcfg-ens33，根据您的实际情况决定。</p>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">1）修改BOOTPROTO参数，把地址协议改为静态IP方式。</span></span><br><span class="line">BOOTPROTO=static  # dhcp-动态分配，static-静态分配（重要）</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">2）修改ONBOOT参数，把开机启动选项ONBOOT设置为<span class="built_in">yes</span>。</span></span><br><span class="line">ONBOOT=yes  # 是否开机引导。</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">3）设置DSN服务器的IP，添加以下内容。</span></span><br><span class="line">DNS1=192.168.75.2  # 第1个DSN服务器的IP地址。</span><br><span class="line">DNS2=114.114.114.114  # 第2个DSN服务器的IP地址。</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">4）设置CentOS7的IP地址、子网掩码和网关参数，添加以下内容。</span></span><br><span class="line">IPADDR=192.168.75.129  # IP地址（重要）。</span><br><span class="line">NETMASK=255.255.255.0  # 子网掩码（重要）。</span><br><span class="line">GATEWAY=192.168.75.2   # 网关（重要）。和 NAT 设置一致</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<p>重启网络服务</p>
-<figure class="highlight text"><table><tr><td class="code"><pre><span class="line">service network restart</span><br><span class="line"></span><br><span class="line">systemctl network restart</span><br></pre></td></tr></table></figure>
-
-<h2 id="Deepin-配置-SSH-远程"><a href="#Deepin-配置-SSH-远程" class="headerlink" title="Deepin 配置 SSH 远程"></a>Deepin 配置 SSH 远程</h2><ol>
-<li>安装 ssh 服务</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo su</span><br><span class="line">apt-get install openssh-server</span><br></pre></td></tr></table></figure>
-
-<ol start="2">
-<li>修改配置文件</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">vi /etc/ssh/sshd_config</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">Authentication:</span></span><br><span class="line">LoginGraceTime 2m</span><br><span class="line"><span class="meta prompt_">#</span><span class="language-bash">PermitRootLogin prohibit-password</span></span><br><span class="line">PermitRootLogin yes  # 允许 root 用户登录</span><br><span class="line">StrictModes yes</span><br></pre></td></tr></table></figure>
-
-<ol start="3">
-<li>重启 SSH 服务端</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo /etc/init.d/ssh start </span><br><span class="line">或者 </span><br><span class="line">service ssh start</span><br></pre></td></tr></table></figure>
-
-<h2 id="CentOS-配置-SSH-远程"><a href="#CentOS-配置-SSH-远程" class="headerlink" title="CentOS 配置 SSH 远程"></a>CentOS 配置 SSH 远程</h2><ol>
-<li>安装 ssh 服务</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">sudo su</span><br><span class="line">apt-get install openssh-server</span><br></pre></td></tr></table></figure>
-
-<ol start="2">
-<li>修改配置文件</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">vi /etc/ssh/sshd_config</span><br><span class="line">Port=22</span><br><span class="line">ListenAddress 0:0:0:0</span><br><span class="line">ListenAddress : :</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">Authentication:</span></span><br><span class="line">LoginGraceTime 2m</span><br><span class="line"><span class="meta prompt_">#</span><span class="language-bash">PermitRootLogin prohibit-password</span></span><br><span class="line">PermitRootLogin yes  # 允许 root 用户登录</span><br><span class="line">StrictModes yes</span><br><span class="line"></span><br><span class="line">PasswordAuthentication yes 开启用户名以及密码进行验证</span><br></pre></td></tr></table></figure>
-
-<ol start="3">
-<li>重启 SSH 服务端</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">service sshd start</span><br></pre></td></tr></table></figure>
-
-<h2 id="Yum-源配置"><a href="#Yum-源配置" class="headerlink" title="Yum 源配置"></a>Yum 源配置</h2><ol>
-<li>安装 wget</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">yum install -y wget</span><br></pre></td></tr></table></figure>
-
-<ol start="2">
-<li>备份&#x2F;etc&#x2F;yum.repos.d&#x2F;CentOS-Base.repo 文件</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">cd /etc/yum.repos.d/</span><br><span class="line"></span><br><span class="line">mv CentOS-Base.repo CentOS-Base.repo.back</span><br></pre></td></tr></table></figure>
-
-<ol start="3">
-<li>下载阿里云的 Centos-6.repo 文件</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">wget -O CentOS-Base.repo http://mirrors.aliyun.com/repo/Centos-7.repo</span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash"></span></span><br><span class="line"><span class="language-bash">curl -o /etc/yum.repos.d/CentOS-Base.repo http://mirrors.aliyun.com/repo/Centos-7.repo</span></span><br></pre></td></tr></table></figure>
-
-<ol start="4">
-<li>重新加载 yum</li>
-</ol>
-<figure class="highlight shell"><table><tr><td class="code"><pre><span class="line">yum clean all</span><br><span class="line">yum makecache</span><br></pre></td></tr></table></figure>
-
-<h2 id="Linux-找回-Root-密码"><a href="#Linux-找回-Root-密码" class="headerlink" title="Linux 找回 Root 密码"></a>Linux 找回 Root 密码</h2><blockquote>
-<p>操作系统：centOS 6.7</p>
-</blockquote>
-<ol>
-<li><p>重启服务器，在进入系统之前按 Esc 键，会进入下面界面；</p>
-<p> <img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Obsidian/20250718205203536.webp"></p>
-</li>
-<li><p>按 e 键出现下面界面，</p>
-<p> <img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Obsidian/20250718205203537.webp"></p>
-</li>
-<li><p>光标移至第二项，然后再按 e 键出现下面界面</p>
-<p> <img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Obsidian/20250718205203538.webp"></p>
-</li>
-<li><p>输入一个空格，再输入一个 1，回车之后，会出现下面界面、</p>
-</li>
-</ol>
-<p>  <img src="https://cdn.jsdelivr.net/gh/AlwaysYo/ImageHost/Obsidian/20250718205203539.webp"></p>
-<ol start="5">
-<li>光标移至第二项，继续按 b 键，系统会自动重启，进入单用户模式，现在可以重置 root 密码了。</li>
-<li>命令行输入：passwd root 回车</li>
-<li>输入新密码 dh-12345556 回车，输入的密码是隐式的，看不见</li>
-<li>输入确认密码，回车，也是隐式的，看到 <code>pass:all authentication tokens updated succcessfully</code> 一行，说明已经修改成功。</li>
-<li>现在重启系统，输入 shutdown –r now,回车，系统重启，输入 root&#x2F;dh-qQ3j!soft,系统登录成功。</li>
-</ol>
-<h2 id="Linux-逻辑卷操作"><a href="#Linux-逻辑卷操作" class="headerlink" title="Linux 逻辑卷操作"></a>Linux 逻辑卷操作</h2><h3 id="物理卷、卷组、逻辑卷介绍"><a href="#物理卷、卷组、逻辑卷介绍" class="headerlink" title="物理卷、卷组、逻辑卷介绍"></a>物理卷、卷组、逻辑卷介绍</h3><p><strong>PE：</strong> 卷的最小单位，默认 4M 大小</p>
-<p><strong>PV：</strong> 物理卷，如果要使用逻辑卷，第一步操作就是将磁盘格式化成 PV</p>
-<p><strong>VG：</strong> 卷组，VG 就是将很多 PE 组合成一个卷组</p>
-<p><strong>LV：</strong> 逻辑卷，逻辑卷最终是给用户使用的，前面的操作都是为创建逻辑卷做准备，创建 LV 大小不能大于 VG 剩余空间</p>
-<h3 id="逻辑卷挂载"><a href="#逻辑卷挂载" class="headerlink" title="逻辑卷挂载"></a>逻辑卷挂载</h3><ol>
-<li>将创建好的卷组 <code>/dev/mapper/vg_storage31245-lv_home</code> 挂载到 <code>/home</code> 上</li>
-</ol>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mount /dev/mapper/vg_storage31245-lv_home /home</span><br></pre></td></tr></table></figure>
-
-<ol start="2">
-<li>查看挂载情况</li>
-</ol>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mount | grep home</span><br></pre></td></tr></table></figure>
-
-<ol start="3">
-<li>便于服务器重启自动挂载，需将创建好的文件系统挂载信息添加到&#x2F;etc&#x2F;fstab 里</li>
-</ol>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">vim /etc/fstab</span><br></pre></td></tr></table></figure>
-
-<h3 id="扩展逻辑卷"><a href="#扩展逻辑卷" class="headerlink" title="扩展逻辑卷"></a>扩展逻辑卷</h3><p>逻辑卷 home 不够用，用已建好的卷组 <code>/dev/mapper/vg_storage31245-lv_home</code> 扩展 home</p>
-<p>给逻辑卷增加空间不会影响以前的数据，所以无需卸载，直接通过命令</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">lvextend -L +100G /dev/mapper/vg_storage31245-lv_home </span><br></pre></td></tr></table></figure>
-
-<p>或</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">lvextend -l 120G /dev/mapper/vg_storage31245-lv_home</span><br></pre></td></tr></table></figure>
-
-<p>设置完成后，要用 <code>resize2fs</code> 命令来同步文件系统</p>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">resize2fs /dev/mapper/vg_storage31245-lv_home</span><br></pre></td></tr></table></figure>
-
-<h3 id="逻辑卷空间释放给其他逻辑卷使用"><a href="#逻辑卷空间释放给其他逻辑卷使用" class="headerlink" title="逻辑卷空间释放给其他逻辑卷使用"></a>逻辑卷空间释放给其他逻辑卷使用</h3><p>释放逻辑卷 <code>/pic</code> 空间给逻辑卷 <code>/home</code> 使用</p>
-<ol>
-<li>卸载逻辑卷 pic (<code>fuser -m /pic</code> 查看哪些进程在使用 &#x2F;pic，用 kill 杀掉)</li>
-</ol>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">umount /pic</span><br></pre></td></tr></table></figure>
-
-<ol start="2">
-<li>通过 <code>e2fsck</code> 命令监测逻辑卷上空余的空间</li>
-</ol>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">e2fsck -f /dev/mapper/vg_storage31245-lv_pic</span><br></pre></td></tr></table></figure>
-
-<ol start="3">
-<li>使用 <code>resize2fs</code> 将文件系统减少到 452G</li>
-</ol>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">resize2fs /dev/mapper/vg_storage31245-lv_pic 452G</span><br></pre></td></tr></table></figure>
-
-<ol start="4">
-<li>使用 <code>lvreduce</code> 将逻辑卷减少到 452G。(文件系统要和逻辑卷大小一致，逻辑卷大会造成空间浪费，逻辑卷小数据会有问题)</li>
-</ol>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">lvreduce -L 452G /dev/mapper/vg_storage31245-lv_pic</span><br></pre></td></tr></table></figure>
-
-<ol start="5">
-<li>使用 <code>mount</code> 命令重新挂载 <code>/pic</code></li>
-</ol>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">mount /dev/mapper/vg_storage31245-lv_pic /pic</span><br></pre></td></tr></table></figure>
-
-<ol start="6">
-<li>将释放出的空间加给 <code>/home</code></li>
-</ol>
-<figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">lvextend -L 220G /dev/mapper/vg_storage31245-lv_home</span><br><span class="line"></span><br><span class="line">resize2fs /dev/mapper/vg_storage31245-lv_home 220G</span><br></pre></td></tr></table></figure>
-]]></content>
-      <categories>
-        <category>操作系统</category>
-      </categories>
-      <tags>
-        <tag>操作系统</tag>
-        <tag>Linux</tag>
       </tags>
   </entry>
 </search>
